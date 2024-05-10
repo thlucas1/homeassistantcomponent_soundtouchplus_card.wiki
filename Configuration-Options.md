@@ -1,8 +1,8 @@
-Most of the configuration of the card can be done via the Card Editor UI, though there are a few options that must be configured manually.
+Most of the configuration of the card can be done via the Card Editor UI, though there are a few options that must be configured manually.  The options documented below will indicate how they can be edited (manual or UI); assume UI editing is available unless otherwise specified.
 
-Before we get into the details, there are a few assumptions to be made when perusing this document:
+There are a few assumptions to be made when perusing this document:
 - You should be familiar with how to edit (and possibly create) an HA dashboard.
-- You should be familiar with how to add a new card using the UI card-picker, or how to configure a card manually via YAML.
+- You should be familiar with how to add a new card using the UI card-picker, or how to configure a dashboard card manually via YAML.
 - The [SoundTouchPlus integration](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki) is installed, configured, and up to date.
 
 Use the following index to get to where you want to be:
