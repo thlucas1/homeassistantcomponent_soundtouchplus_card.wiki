@@ -52,11 +52,11 @@ A value of "fill" can also be used (requires manual editing) to utilize 100% of 
 _YAML Example_  
 Renders the card with a height of 40.5rem units.
 ```
-width: 40.5
+height: 40.5
 ```  
 Renders the card with a height of 100%.
 ```
-width: fill
+height: fill
 ```  
 
 ### `sections` Card Sections
