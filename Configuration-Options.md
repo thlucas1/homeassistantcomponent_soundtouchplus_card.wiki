@@ -27,7 +27,12 @@ Use the following index to get to where you want to be:
   * [`recentBrowserSubTitle` Section Sub-Title](#recentbrowsersubtitle-section-sub-title)
   * [`recentBrowserTitle` Section Title](#recentbrowsertitle-section-title)
 
-* [Pandora Options]()
+* [Pandora Options](#pandora-section-options)
+  * [`pandoraBrowserItemsHideSource` Media Browser Hide Source](#pandorabrowseritemshidesource-media-browser-hide-source)
+  * [`pandoraBrowserItemsHideTitle` Media Browser Hide Title](#pandorabrowseritemshidetitle-media-browser-hide-titles)
+  * [`pandoraBrowserItemsPerRow` Media Browser Items Per Row](#pandorabrowseritemsperrow-media-browser-items-per-row)
+  * [`pandoraBrowserSubTitle` Section Sub-Title](#pandorabrowsersubtitle-section-sub-title)
+  * [`pandoraBrowserTitle` Section Title](#pandorabrowsertitle-section-title)
 
 * [Manual Configuration Options]()
 
@@ -306,6 +311,76 @@ Renders the following:  `"Bose-ST10-1" Recently Played`
 recentBrowserTitle: '"{player.name}" Recently Played'
 ```  
 
+
+## Pandora Section Options
+
+These options control the look and feel of the Pandora section of the card.
+
+### `pandoraBrowserItemsHideTitle` Media Browser Hide Titles
+Hide titles displayed for Pandora media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+pandoraBrowserItemsHideTitle: false
+```  
+
+### `pandoraBrowserItemsPerRow` Media Browser Items per Row
+Number of items to display in a single row of the Pandora media browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+pandoraBrowserItemsPerRow: 9
+```  
+
+### `pandoraBrowserSubTitle` Section Sub-Title
+Sub-Title displayed at the top of the Pandora media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section sub-title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when the Pandora media list was last refreshed.  
+Renders the following:  `refreshed on 5/10/2024, 10:43:20 AM`
+```
+pandoraBrowserSubTitle: refreshed on {lastupdatedon}
+```  
+
+### `pandoraBrowserTitle` Section Title
+Title displayed at the top of the Pandora media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Pandora`
+```
+pandoraBrowserTitle: '"{player.name}" Pandora'
+```  
 
 
 ## Media Player Override Parameters
