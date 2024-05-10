@@ -13,16 +13,21 @@ Use the following index to get to where you want to be:
   * [`title` Title Text](#title-title-text)
   * [`width` Card Width](#width-card-width)
 * [Preset Options]()
+  * [`presetbrowseritemshidesource` Media Browser Hide Source](#presetbrowseritemshidesource-preset-media-browser-hide-source)
+  * [`presetbrowseritemshidetitle` Media Browser Hide Title](#presetbrowseritemshidetitle-preset-media-browser-hide-titles)
+  * [`presetbrowseritemsperrow` Media Browser Items Per Row](#presetbrowseritemsperrow-preset-media-browser-items-per-row)
+  * [`presetbrowsersubtitle` Sub-Title](#presetbrowsersubtitle-preset-section-sub-title)
+  * [`presetbrowsertitle` Title](#presetbrowsertitle-preset-section-title)
+
 * [Recently Played Options]()
 * [Pandora Options]()
 * [Manual Configuration Options]()
 * [Media Player Override Parameters](#media-player-override-parameters)
 
+
 ## General Options
 
 These options control the overall look and feel of the card.
-
-Options are documented in YAML keyword alphabetical order.
 
 ### `entity_id` Media Player Entity Id
 SoundTouchPlus media player entity id that will be used to retrieve data from the SoundTouch device.  
@@ -94,7 +99,9 @@ Title that is displayed at the top of the card, above the section area.
 - required: false
 - default: none
 
-This value supports MediaPlayer override parameters.
+Omit this parameter to hide the card title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
@@ -125,6 +132,87 @@ width: fill
 ```  
 
 
+## Preset Options
+
+These options control the look and feel of the Presets section of the card.
+
+### `presetBrowserTitle` Preset Section Title
+Title displayed at the top of the Preset media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Presets`
+```
+presetBrowserTitle: '"{player.name}" Presets'
+```  
+
+### `presetBrowserSubTitle` Preset Section Sub-Title
+Sub-Title displayed at the top of the Preset media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section sub-title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when a preset was last set (or cleared) on the device.  
+Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
+```
+presetBrowserSubTitle: last updated on {player.soundtouchplus_presets_lastupdated}
+```  
+
+### `presetBrowserItemsPerRow` Preset Media Browser Items per Row
+Number of items to display in a single row of the Preset media browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+presetBrowserItemsPerRow: 3
+```  
+
+### `presetBrowserItemsHideTitle` Preset Media Browser Hide Titles
+Hide titles displayed for Preset media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+presetBrowserItemsHideTitle: false
+```  
+
+### `presetBrowserItemsHideSource` Preset Media Browser Hide Source
+Hide source titles displayed for Preset media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+presetBrowserItemsHideSource: false
+```  
 
 
 ## Media Player Override Parameters
