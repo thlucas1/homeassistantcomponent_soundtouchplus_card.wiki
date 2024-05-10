@@ -7,12 +7,13 @@ There are a few assumptions to be made when perusing this document:
 
 Use the following index to get to where you want to be:
 * [General Options](#general-options)
-  * [`entity_id` Media Player Entity Id](#entity_id-entity-id)
+  * [`entity_id` Media Player Entity Id](#entity_id-media-player-entity-id)
   * [`height` Card Height](#height-card-height)
   * [`sections` Card Sections](#sections-card-sections)
   * [`title` Title Text](#title-title-text)
   * [`width` Card Width](#width-card-width)
-* [Preset Options]()
+
+* [Preset Options](#preset-options)
   * [`presetBrowserItemsHideSource` Media Browser Hide Source](#presetbrowseritemshidesource-preset-media-browser-hide-source)
   * [`presetBrowserItemsHideTitle` Media Browser Hide Title](#presetbrowseritemshidetitle-preset-media-browser-hide-titles)
   * [`presetBrowserItemsPerRow` Media Browser Items Per Row](#presetbrowseritemsperrow-preset-media-browser-items-per-row)
@@ -20,8 +21,16 @@ Use the following index to get to where you want to be:
   * [`presetBrowserTitle` Title](#presetbrowsertitle-preset-section-title)
 
 * [Recently Played Options]()
+  * [`recentBrowserItemsHideSource` Media Browser Hide Source](#recentbrowseritemshidesource-recent-media-browser-hide-source)
+  * [`recentBrowserItemsHideTitle` Media Browser Hide Title](#recentbrowseritemshidetitle-recent-media-browser-hide-titles)
+  * [`recentBrowserItemsPerRow` Media Browser Items Per Row](#recentbrowseritemsperrow-recent-media-browser-items-per-row)
+  * [`recentBrowserSubTitle` Sub-Title](#recentbrowsersubtitle-recent-section-sub-title)
+  * [`recentBrowserTitle` Title](#recentbrowsertitle-recent-section-title)
+
 * [Pandora Options]()
+
 * [Manual Configuration Options]()
+
 * [Media Player Override Parameters](#media-player-override-parameters)
 
 
@@ -212,6 +221,89 @@ Hide source titles displayed for Preset media browser items.
 _YAML Example_  
 ```
 presetBrowserItemsHideSource: false
+```  
+
+
+## Recently Played Options
+
+These options control the look and feel of the Recently Played section of the card.
+
+### `recentBrowserTitle` Recently Played Section Title
+Title displayed at the top of the Recently Played media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Recently Played`
+```
+recentBrowserTitle: '"{player.name}" Recently Played'
+```  
+
+### `recentBrowserSubTitle` Recently Played Section Sub-Title
+Sub-Title displayed at the top of the Recently Played media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the section sub-title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when the recently played media list was last updated on the device.  
+Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
+```
+recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
+```  
+
+### `recentBrowserItemsPerRow` Recently Played Media Browser Items per Row
+Number of items to display in a single row of the Recently Played media browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+recentBrowserItemsPerRow: 3
+```  
+
+### `recentBrowserItemsHideTitle` Recently Played Media Browser Hide Titles
+Hide titles displayed for Recently Played media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+recentBrowserItemsHideTitle: false
+```  
+
+### `recentBrowserItemsHideSource` Recently Played Media Browser Hide Source
+Hide source titles displayed for Recently Played media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+recentBrowserItemsHideSource: false
 ```  
 
 
