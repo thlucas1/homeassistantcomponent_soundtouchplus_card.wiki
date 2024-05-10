@@ -36,7 +36,7 @@ Use the following index to get to where you want to be:
 * [Manual Configuration Options](#manual-configuration-options)
   * [`customImageUrls` Custom Image URL's](#customimageurls-custom-image-urls)
 
-* [Media Player Override Parameters](#media-player-override-parameters)
+* [Title Formatter Options](#media-player-override-parameters)
 
 
 ## General Options
@@ -115,7 +115,7 @@ Title that is displayed at the top of the card, above the section area.
 
 Omit this parameter to hide the card title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
@@ -201,7 +201,7 @@ Sub-Title displayed at the top of the Preset media browser section form.
 
 Omit this parameter to hide the section sub-title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the formatted date time of when a preset was last set (or cleared) on the device.  
@@ -219,7 +219,7 @@ Title displayed at the top of the Preset media browser section form.
 
 Omit this parameter to hide the section title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
@@ -284,7 +284,7 @@ Sub-Title displayed at the top of the Recently Played media browser section form
 
 Omit this parameter to hide the section sub-title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the formatted date time of when the recently played media list was last updated on the device.  
@@ -302,7 +302,7 @@ Title displayed at the top of the Recently Played media browser section form.
 
 Omit this parameter to hide the section title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
@@ -355,7 +355,7 @@ Sub-Title displayed at the top of the Pandora media browser section form.
 
 Omit this parameter to hide the section sub-title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the formatted date time of when the Pandora media list was last refreshed.  
@@ -373,7 +373,7 @@ Title displayed at the top of the Pandora media browser section form.
 
 Omit this parameter to hide the section title display area.  
 
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
@@ -419,8 +419,11 @@ customImageUrls:
 ```  
 
 
-## Media Player Override Parameters
+## Title Formatter Options
 
-These options control the overall look and feel of the card.
+The following keywords can be specified in various title fields, and are replace with equivalent values from various sources.
 
-
+- `{player.name}` media player friendly name (e.g. "LivingRoom Soundbar").
+- `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
+- `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
+- `{lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
