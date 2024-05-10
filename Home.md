@@ -1,4 +1,3 @@
-Welcome to the homeassistantcomponent_soundtouchplus_card wiki!
 Welcome to the SoundTouchPlus Custom Card for Home Assistant wiki.
 
 Here are a few helpful links to get you started:
