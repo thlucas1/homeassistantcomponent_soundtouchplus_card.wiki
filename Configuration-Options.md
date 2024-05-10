@@ -28,13 +28,13 @@ Use the following index to get to where you want to be:
   * [`recentBrowserTitle` Section Title](#recentbrowsertitle-section-title)
 
 * [Pandora Options](#pandora-section-options)
-  * [`pandoraBrowserItemsHideSource` Media Browser Hide Source](#pandorabrowseritemshidesource-media-browser-hide-source)
   * [`pandoraBrowserItemsHideTitle` Media Browser Hide Title](#pandorabrowseritemshidetitle-media-browser-hide-titles)
   * [`pandoraBrowserItemsPerRow` Media Browser Items Per Row](#pandorabrowseritemsperrow-media-browser-items-per-row)
   * [`pandoraBrowserSubTitle` Section Sub-Title](#pandorabrowsersubtitle-section-sub-title)
   * [`pandoraBrowserTitle` Section Title](#pandorabrowsertitle-section-title)
 
-* [Manual Configuration Options]()
+* [Manual Configuration Options](#manual-configuration-options)
+  * [`customImageUrls` Custom Image URL's](#customimageurls-custom-image-urls)
 
 * [Media Player Override Parameters](#media-player-override-parameters)
 
@@ -79,7 +79,7 @@ height: fill
 ```  
 
 ### `sections` Card Sections
-An array of strings that control which sections of the card will be visible.  
+Controls which sections of the card will be visible.  
 
 - type: string array
 - required: false
@@ -380,6 +380,42 @@ Display the specified text along with the name of the media player.
 Renders the following:  `"Bose-ST10-1" Pandora`
 ```
 pandoraBrowserTitle: '"{player.name}" Pandora'
+```  
+
+
+## Manual Configuration Options
+
+These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
+
+### `customImageUrls` Custom Image URL's
+Provides custom images to display for media items based upon a matching title name.   
+
+Also provides custom images for media items that have no covert art image url, as well as empty preset slots.
+
+- type: array[title: imageurl]
+- required: false
+- default: none
+
+The value array is comprised of `title:value` sub-items:
+- `title` is the track title to match on, or the special titles of `default` or `empty preset`.  Any special characters in the title are removed before comparison.  For example, if the track title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.
+
+- `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `config\www\`, just use a prefix of `/local/...` (see example below).
+
+_YAML Example_  
+Provide custom images for the following track titles:
+- "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/my_private_playlist.png`).
+- "Daily Mix 1" - uses Home Assistant Brands repository image for SpotifyPlus (e.g. Spotify logo).
+- "Daily Mix 2" - uses an external CDN url to the image (e.g. `https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd`).
+- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/default.png`)
+- "empty preset" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/empty_preset.png`)
+
+```
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
+  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
+  Daily Mix 2: https://brands.home-assistant.io/spotifyplus/icon.png
 ```  
 
 
