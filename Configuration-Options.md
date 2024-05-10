@@ -14,13 +14,13 @@ Use the following index to get to where you want to be:
   * [`width` Card Width](#width-card-width)
 
 * [Preset Options](#preset-options)
-  * [`presetBrowserItemsHideSource` Media Browser Hide Source](#presetbrowseritemshidesource-preset-media-browser-hide-source)
-  * [`presetBrowserItemsHideTitle` Media Browser Hide Title](#presetbrowseritemshidetitle-preset-media-browser-hide-titles)
-  * [`presetBrowserItemsPerRow` Media Browser Items Per Row](#presetbrowseritemsperrow-preset-media-browser-items-per-row)
-  * [`presetBrowserSubTitle` Sub-Title](#presetbrowsersubtitle-preset-section-sub-title)
-  * [`presetBrowserTitle` Title](#presetbrowsertitle-preset-section-title)
+  * [`presetBrowserItemsHideSource` Media Browser Hide Source](#presetbrowseritemshidesource-media-browser-hide-source)
+  * [`presetBrowserItemsHideTitle` Media Browser Hide Title](#presetbrowseritemshidetitle-media-browser-hide-titles)
+  * [`presetBrowserItemsPerRow` Media Browser Items Per Row](#presetbrowseritemsperrow-media-browser-items-per-row)
+  * [`presetBrowserSubTitle` Section Sub-Title](#presetbrowsersubtitle-section-sub-title)
+  * [`presetBrowserTitle` Section Title](#presetbrowsertitle-section-title)
 
-* [Recently Played Options]()
+* [Recently Played Options](#recently-played-options)
   * [`recentBrowserItemsHideSource` Media Browser Hide Source](#recentbrowseritemshidesource-recent-media-browser-hide-source)
   * [`recentBrowserItemsHideTitle` Media Browser Hide Title](#recentbrowseritemshidetitle-recent-media-browser-hide-titles)
   * [`recentBrowserItemsPerRow` Media Browser Items Per Row](#recentbrowseritemsperrow-recent-media-browser-items-per-row)
@@ -145,25 +145,49 @@ width: fill
 
 These options control the look and feel of the Presets section of the card.
 
-### `presetBrowserTitle` Preset Section Title
-Title displayed at the top of the Preset media browser section form.
+### `presetBrowserItemsHideSource` Media Browser Hide Source
+Hide source titles displayed for Preset media browser items.
 
-- type: string
+- type: boolean
 - required: false
-- default: none
-
-Omit this parameter to hide the section title display area.  
-
-This value supports [Media Player Override Parameters](#media-player-override-parameters).
+- default: false
 
 _YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Presets`
 ```
-presetBrowserTitle: '"{player.name}" Presets'
+presetBrowserItemsHideSource: false
 ```  
 
-### `presetBrowserSubTitle` Preset Section Sub-Title
+### `presetBrowserItemsHideTitle` Media Browser Hide Titles
+Hide titles displayed for Preset media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+presetBrowserItemsHideTitle: false
+```  
+
+### `presetBrowserItemsPerRow` Media Browser Items per Row
+Number of items to display in a single row of the Preset media browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+presetBrowserItemsPerRow: 3
+```  
+
+### `presetBrowserSubTitle` Section Sub-Title
 Sub-Title displayed at the top of the Preset media browser section form.
 
 - type: string
@@ -181,46 +205,22 @@ Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
 presetBrowserSubTitle: last updated on {player.soundtouchplus_presets_lastupdated}
 ```  
 
-### `presetBrowserItemsPerRow` Preset Media Browser Items per Row
-Number of items to display in a single row of the Preset media browser section form.
+### `presetBrowserTitle` Section Title
+Title displayed at the top of the Preset media browser section form.
 
-- type: integer
+- type: string
 - required: false
-- default: 3
-- range: 1 - 6
+- default: none
 
-Use a value of 1 to display the items as a vertical list.  
-Use a value of more than 1 to display the items in a horizontal list.
+Omit this parameter to hide the section title display area.  
+
+This value supports [Media Player Override Parameters](#media-player-override-parameters).
 
 _YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Presets`
 ```
-presetBrowserItemsPerRow: 3
-```  
-
-### `presetBrowserItemsHideTitle` Preset Media Browser Hide Titles
-Hide titles displayed for Preset media browser items.
-
-- type: boolean
-- required: false
-- default: false
-
-If the Title is hidden, then the sub-title is also hidden.
-
-_YAML Example_  
-```
-presetBrowserItemsHideTitle: false
-```  
-
-### `presetBrowserItemsHideSource` Preset Media Browser Hide Source
-Hide source titles displayed for Preset media browser items.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-presetBrowserItemsHideSource: false
+presetBrowserTitle: '"{player.name}" Presets'
 ```  
 
 
