@@ -427,3 +427,12 @@ The following keywords can be specified in various title fields, and are replace
 - `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
 - `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
 - `{lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
+
+For date field replacements, the JavaScript `toLocaleString()` method is used to return the formatted date using the current locale.
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when the recently played media list was last updated on the device.  
+Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
+```
+recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
+```  
