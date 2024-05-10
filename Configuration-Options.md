@@ -7,10 +7,10 @@ There are a few assumptions to be made when perusing this document:
 
 Use the following index to get to where you want to be:
 * [General Options](#general-options)
-  * [`title` Title Text](#title-title-text)
   * [`entity_id` Media Player Entity Id](#entity_id-entity-id)
   * [`height` Card Height](#height-card-height)
   * [`sections` Card Sections](#sections-card-sections)
+  * [`title` Title Text](#title-title-text)
   * [`width` Card Width](#width-card-width)
 * [Preset Options]()
 * [Recently Played Options]()
@@ -47,7 +47,7 @@ Height of the card, as expressed in 'rem' units.
 
 The numeric (rem units) format is good for Masonry dashboard types, where the card must be positioned alongside other cards in the space.
 
-A value of "fill" can also be used (requires manual editing) to utilize 100% of the available vertical space.  This is good for Panel dashboard types, where you want the whole space filled up with the card contents.
+A value of "fill" can also be used to utilize 100% of the available vertical space.  This is good for Panel dashboard types, where you want the whole space filled up with the card contents.
 
 _YAML Example_  
 Renders the card with a height of 40.5rem units.
@@ -112,7 +112,7 @@ Width of the card, as expressed in 'rem' units.
 
 The numeric (rem units) format is good for Masonry dashboard types, where the card must be positioned alongside other cards in the space.
 
-A value of "fill" can also be used (requires manual editing) to utilize 100% of the available horizontal space.  This is good for Panel dashboard types, where you want the whole space filled up with the card contents.
+A value of "fill" can also be used to utilize 100% of the available horizontal space.  This is good for Panel dashboard types, where you want the whole space filled up with the card contents.
 
 _YAML Example_  
 Renders the card with a width of 40.5rem units.
