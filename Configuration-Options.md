@@ -1,5 +1,3 @@
-# Configuration Options
-
 Most of the configuration of the card can be done via the Card Editor UI, though there are a few options that must be configured manually.
 
 Before we get into the details, there are a few assumptions to be made when perusing this document:
