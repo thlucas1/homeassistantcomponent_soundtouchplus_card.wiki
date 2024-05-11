@@ -5,19 +5,22 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 
 # Index
 * [Panel Configurations](#panel-configurations)
+  * [Pandora Stations](#pandora-stations-panel-card)
+  * [Presets](#presets-panel-card)
+  * [Recently Played](#presets-panel-card)
 
 
 ## Panel Configurations
 The following cards are configured using the dashboard `Panel (1 card)` view type.
 
-### Pandora Panel Card
+### Pandora Stations Panel Card
 Displays your Pandora Stations in a full-width panel.
 
 ### How it Looks
 <img src="images/UIDashboards/panel_pandora.png?v01_20240317">   
 
 ### Card Definition YAML
-Add the following YAML to a dashboard of your choice who;s view type is set to `Panel (1 card)`.  
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
 
 You will need to make the following changes to the YAML:
 - change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
@@ -39,6 +42,72 @@ pandoraBrowserItemsHideTitle: false
 pandoraSourceAccount: YOUR_PANDORA_USERNAME
 customImageUrls:
   default: /local/images/soundtouchplus_card_customimages/default.png
+```
+
+### Presets Panel Card
+Displays your Presets in a full-width panel.
+
+### How it Looks
+<img src="images/UIDashboards/panel_presets.png?v01_20240317">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - presets
+height: fill
+width: fill
+presetBrowserTitle: My SoundTouch Presets
+presetBrowserSubTitle: >-
+  refreshed on {player.soundtouchplus_presets_lastupdated} from device
+  "{player.name}"
+presetBrowserItemsPerRow: 6
+presetBrowserItemsHideTitle: false
+presetBrowserItemsHideSource: false
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
+  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
+```
+
+
+### Recently Played Panel Card
+Displays your Recently Played media items in a full-width panel.
+
+### How it Looks
+<img src="images/UIDashboards/panel_recently_played.png?v01_20240317">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - recents
+height: fill
+width: fill
+recentBrowserTitle: My SoundTouch Recently Played Media
+recentBrowserSubTitle: >-
+  refreshed on {player.soundtouchplus_recents_lastupdated} from device "{player.name}"
+recentBrowserItemsPerRow: 10
+recentBrowserItemsHideTitle: false
+recentBrowserItemsHideSource: false
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
+  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
 ```
 
 
