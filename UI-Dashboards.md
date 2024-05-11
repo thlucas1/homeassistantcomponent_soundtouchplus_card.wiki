@@ -17,7 +17,7 @@ Displays your Pandora Stations in a full-width panel.
 <img src="images/UIDashboards/panel_pandora.png?v01_20240317">   
 
 ### Card Definition YAML
-Add the following YAML to a dashboard of your choice.  
+Add the following YAML to a dashboard of your choice who;s view type is set to `Panel (1 card)`.  
 
 You will need to make the following changes to the YAML:
 - change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
