@@ -461,6 +461,11 @@ recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdate
 
 This section tries to document common problems that you might encounter while configuring the card.
 
+Use the following index to get to where you want to be:
+* [Error - Entity id not configured](#error---entity-id-not-configured)
+* [Error - Pandora user account not configured](#error---pandora-user-account-not-configured)
+
+
 ### Error - Entity id not configured
 The `SoundTouchPlus media player entity id not configured` message appears when the entity id value has not been set to a valid SoundTouchPlus integration media player entity id value.  
 
@@ -474,7 +479,3 @@ The `Pandora user account not configured` message appears in the Pandora section
 To fix, select a value from the [Pandora Source Account](#pandorasourceaccount-source-account) selection box, or supply a valid `pandoraSourceAccount` option keyword.
 
 <img src="images/ConfigurationOptions/error_pandora_user_not_configured.png?v01_20240510">
-
-
-
-Pandora user account not configured
