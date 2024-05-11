@@ -32,11 +32,14 @@ Use the following index to get to where you want to be:
   * [`pandoraBrowserItemsPerRow` Media Browser Items Per Row](#pandorabrowseritemsperrow-media-browser-items-per-row)
   * [`pandoraBrowserSubTitle` Section Sub-Title](#pandorabrowsersubtitle-section-sub-title)
   * [`pandoraBrowserTitle` Section Title](#pandorabrowsertitle-section-title)
+  * [`pandoraSourceAccount` Source Account](#pandorasourceaccount-section-title)
 
 * [Manual Configuration Options](#manual-configuration-options)
   * [`customImageUrls` Custom Image URL's](#customimageurls-custom-image-urls)
 
 * [Title Formatter Options](#media-player-override-parameters)
+
+* [Troubleshooting](#troubleshooting)
 
 
 ## General Options
@@ -51,6 +54,8 @@ SoundTouchPlus media player entity id that will be used to retrieve data from th
 - default: none
 
 This must be a SoundTouchPlus integration media player, as it knows how to communicate with the SoundTouch device (other media players do not).
+
+The Card Editor will display a `SoundTouchPlus media player entity id not configured` error message until this option is set with a valid value.
 
 _YAML Example_  
 ```
@@ -382,6 +387,20 @@ Renders the following:  `"Bose-ST10-1" Pandora`
 pandoraBrowserTitle: '"{player.name}" Pandora'
 ```  
 
+### `pandoraSourceAccount` Source Account
+Source account (e.g. Pandora username) used to connect to the Pandora music service.  
+
+- type: string
+- required: true
+- default: none
+
+This account MUST be defined in the SoundTouch device source list.
+
+_YAML Example_  
+```
+pandoraSourceAccount: 'JohnSmith@yahoo.com'
+```  
+
 
 ## Manual Configuration Options
 
@@ -436,3 +455,26 @@ Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
 ```
 recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
 ```  
+
+
+## Troubleshooting
+
+This section tries to document common problems that you might encounter while configuring the card.
+
+### Error - Entity id not configured
+The `SoundTouchPlus media player entity id not configured` message appears when the entity id value has not been set to a valid SoundTouchPlus integration media player entity id value.  
+
+To fix, select a value from the [Media Player Entity Id](#entity_id-media-player-entity-id) selection box, or supply a valid `entity_id` option keyword.
+
+<img src="images/ConfigurationOptions/error_entityid_not_configured.png?v01_20240510">
+
+### Error - Pandora user account not configured
+The `Pandora user account not configured` message appears in the Pandora section's media list when a valid Pandora user account value has not been set.  If entered manually, the user account value must match what is configured on the SoundTouch device.
+
+To fix, select a value from the [Pandora Source Account](#pandorasourceaccount-source-account) selection box, or supply a valid `pandoraSourceAccount` option keyword.
+
+<img src="images/ConfigurationOptions/error_pandora_user_not_configured.png?v01_20240510">
+
+
+
+Pandora user account not configured
