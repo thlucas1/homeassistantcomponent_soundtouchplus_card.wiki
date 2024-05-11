@@ -205,7 +205,4 @@ customImageUrls:
   empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
   My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
-  I Need You: https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd
-  Grave Robber: https://i.scdn.co/image/ab67616d0000b273f695a68ba59a73597e11fb76
-  LiGhT rAiLs: /local/images/soundtouchplus_card_customimages/LiGhT%20rAiLs.png
 ```
