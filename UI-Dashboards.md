@@ -7,7 +7,7 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 * [Panel Configurations](#panel-configurations)
   * [Pandora Stations](#pandora-stations-panel-card)
   * [Presets](#presets-panel-card)
-  * [Recently Played](#recently-played-masonry-card)
+  * [Recently Played](#recently-played-panel-card)
 
 * [Masonry Configurations](#masonry-configurations)
   * [Pandora Stations](#pandora-stations-masonry-card)

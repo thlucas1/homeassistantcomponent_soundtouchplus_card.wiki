@@ -1,13 +1,42 @@
-The following is a quick overview of the features and functionality that this card provides.
+Features and functionality index.
 
-Check out the [Configuration Options page](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus_card/wiki/Configuration-Options) for details on how to modify the look and feel of the card.
+* [Card Layout](#card-layout)
+* [Section Content](#section-content)
+  * [Pandora Stations](#pandora-stations-section)
+  * [Presets](#presets-section)
+  * [Recently Played](#recently-played-section)
+* [Media Browser](#media-browser)
+
+
+## Card Layout
+Ccard layout is comprised of a header, content, and footer areas.  
+
+- __Header__ : This area is used to display a title that represents the card as a whole (e.g. "My SoundTouch Info").  The header will not be shown if the title content is empty or not configured.
+
+- __Content__ : This area is used to display selected section content.
+
+- __Footer__ : This area is used to display section selection icons if multiple sections of the card are enabled.  The footer will not be shown if only one section is selected.
+
+
+## Section Content
+
+Sections are enabled / disabled via [Card Configuration](./Configuration-Options.md#sections-card-sections).  
+
+Multiple sections can be enabled in the card, but only one section is displayed at a time in the content area.  A section is selected for display by clicking on its icon located in the footer area.  In most cases, the section content is refreshed when you switch to the section.
+
+A single section can be enabled in the card, which will only show content for that section.This configuration allows you to show the different sections next to each other (in a horizontal stack lets say) by adding multiple instances of the card with different sections enabled.
+
+ By default, the Presets and Recently Played sections of the card are enabled.
+
+ The following is a detailed explanation of the individual sections.
 
 * [Pandora Stations](#pandora-stations)
 * [Presets](#presets)
 * [Recently Played](#recently-played)
 * [Media Browser](#media-browser)
 
-## Pandora Stations
+
+### Pandora Stations Section
 
 You must have the Pandora Music Service configured on the SoundTouch device in order for the card to access Pandora.  The Pandora Music Service can be added and configured via the Bose SoundTouch App.  
 
@@ -18,10 +47,10 @@ Pandora Stations are retrieved from the SoundTouch device using the `PANDORA` so
 Pandora Stations are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
 
-## Presets
+### Presets Section
 
 
-## Recently Played
+### Recently Played Section
 
 
 ## Media Browser

@@ -433,7 +433,7 @@ Also provides custom images for media items that have no covert art image url, a
 - default: none
 
 The value array is comprised of `title:value` sub-items:
-- `title` is the track title to match on, or the special titles of `default` or `empty preset`.  Any special characters in the title are removed before comparison.  For example, if the track title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.
+- `title` is the track title to match on, or the special titles of `default` or `empty preset`.  Any special characters in the title are removed before comparison.  For example, if the track title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
 
 - `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `config\www\`, just use a prefix of `/local/...` (see example below).
 
