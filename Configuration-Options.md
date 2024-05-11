@@ -463,6 +463,7 @@ The following keywords can be specified in various title fields, and are replace
 - `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
 - `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
 - `{lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
+- `{config.pandorasourceaccount}` - Pandora source account named defined in the configuration.
 
 For date field replacements, the JavaScript `toLocaleString()` method is used to return the formatted date using the current locale.
 
