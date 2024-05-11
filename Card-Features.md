@@ -54,8 +54,22 @@ Pandora Stations are presented to the user in a [Media Browser](#media-browser) 
 
 ### Presets Section
 
+This section will display Presets that are stored on the SoundTouch device.
+
+Presets can be set via the SoundTouch App, or by pressing a physical button on the device (if the model supports it).
+
+Presets are retrieved from the SoundTouch device using the SoundTouchPlus [preset_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-preset-list) service.  The presets are retrieved in real time by the device (not cached), so any preset changes you just made via the SoundTouch App or from the device should show up immediately.  The card will also update if the SoundTouchPlus integration detects a preset list change in real-time (e.g. when a preset is set via the SoundTouch App, or physical button press).
+
+Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPreset` in order for it to be stored as a preset.
+
 
 ### Recently Played Section
+
+This section will display Recently Played items that are stored on the SoundTouch device.
+
+Recently Played items are retrieved from the SoundTouch device using the SoundTouchPlus [recent_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-recent-list) service.  The items are retrieved in real time by the device (not cached).  The card will also update if the SoundTouchPlus integration detects a recently played list change in real-time.
+
+Recently played items are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
 
 ## Media Browser
