@@ -3,7 +3,7 @@ Welcome to the SoundTouchPlus Custom Card for Home Assistant wiki.
 Here are a few helpful links to get you started:
 * [Installation Instructions](./Installation-Instructions)
 * [Configuration Options](./Configuration-Options)
-* [UI Dashboard Examples](./UI-Dashboards)
+* [UI Dashboards](./UI-Dashboards)
 
 ## Report a Problem
 Are you having a problem with the card?  Submit a [Bug Report](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus_card/issues/new?assignees=&labels=Bug&projects=&template=bug.yml) to bring the issue to my attention.  I receive a notification when a new issue is opened, and will do my best to address it in a prompt and professional manner.
