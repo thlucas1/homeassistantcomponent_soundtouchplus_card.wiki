@@ -7,7 +7,12 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 * [Panel Configurations](#panel-configurations)
   * [Pandora Stations](#pandora-stations-panel-card)
   * [Presets](#presets-panel-card)
-  * [Recently Played](#presets-panel-card)
+  * [Recently Played](#recently-played-masonry-card)
+
+* [Masonry Configurations](#masonty-configurations)
+  * [Pandora Stations](#pandora-stations-masonry-card)
+  * [Presets](#presets-masonry-card)
+  * [Recently Played](#recently-played-masonry-card)
 
 
 ## Panel Configurations
@@ -77,7 +82,6 @@ customImageUrls:
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
 ```
 
-
 ### Recently Played Panel Card
 Displays your Recently Played media items in a full-width panel.
 
@@ -111,4 +115,97 @@ customImageUrls:
 ```
 
 
+## Masonry Configurations
+The following cards are configured using the dashboard `Masonry` view type.
 
+### Pandora Stations Masonry Card
+Displays your Pandora Stations in a card with default dimensions.
+
+### How it Looks
+<img src="images/UIDashboards/masonry_pandora.png?v01_20240510">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+- change `YOUR_PANDORA_USERNAME` to your SoundTouch Pandora source account name (e.g. `mypandorausername@yahoo.com`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - pandorastations
+pandoraBrowserTitle: My Pandora Stations - "{player.name}"
+pandoraBrowserSubTitle: refreshed on {lastupdatedon}
+pandoraBrowserItemsPerRow: 4
+pandoraBrowserItemsHideTitle: false
+pandoraSourceAccount: YOUR_PANDORA_USERNAME
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+```
+
+### Presets Masonry Card
+Displays your Presets in a card with default dimensions.
+
+### How it Looks
+<img src="images/UIDashboards/masonry_presets.png?v01_20240317">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - presets
+presetBrowserTitle: My SoundTouch Presets
+presetBrowserSubTitle: >-
+  refreshed on {player.soundtouchplus_presets_lastupdated} from device
+  "{player.name}"
+presetBrowserItemsPerRow: 3
+presetBrowserItemsHideTitle: false
+presetBrowserItemsHideSource: false
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
+  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
+```
+
+### Recently Played Masonry Card
+Displays your Recently Played media items in a card with default dimensions.
+
+### How it Looks
+<img src="images/UIDashboards/masonry_recently_played.png?v01_20240317">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - recents
+recentBrowserTitle: My SoundTouch Recently Played Media
+recentBrowserSubTitle: >-
+  refreshed on {player.soundtouchplus_recents_lastupdated} from device
+  "{player.name}"
+recentBrowserItemsPerRow: 4
+recentBrowserItemsHideTitle: false
+recentBrowserItemsHideSource: false
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
+  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
+  I Need You: https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd
+  Grave Robber: https://i.scdn.co/image/ab67616d0000b273f695a68ba59a73597e11fb76
+  LiGhT rAiLs: /local/images/soundtouchplus_card_customimages/LiGhT%20rAiLs.png
+```
