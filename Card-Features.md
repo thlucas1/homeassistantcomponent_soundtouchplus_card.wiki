@@ -20,7 +20,7 @@ Ccard layout is comprised of a header, content, and footer areas.
 
 ## Section Content
 
-Sections are enabled / disabled via [Card Configuration](./Configuration-Options.md#sections-card-sections).  
+Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections-card-sections).  
 
 Multiple sections can be enabled in the card, but only one section is displayed at a time in the content area.  A section is selected for display by clicking on its icon located in the footer area.  In most cases, the section content is refreshed when you switch to the section.
 
