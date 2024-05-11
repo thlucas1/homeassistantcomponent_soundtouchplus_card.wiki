@@ -5,6 +5,7 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 * [Pandora Stations](#pandora-stations)
 * [Presets](#presets)
 * [Recently Played](#recently-played)
+* [Media Browser](#media-browser)
 
 ## Pandora Stations
 
@@ -27,7 +28,7 @@ Pandora Stations are presented to the user in a [Media Browser](#media-browser) 
 
 Most of the various section displays in the card utilize a media browser for displaying media content items.  This media browser functionality is similar to the Home Assistant Media Browser functionality in how it looks, but it behaves a little bit differently under the covers.  
 
-Here a few fetures of the media browser:
+Here are a few features of the media browser:
 
 - supports item click functionality to play the given content.  The item is immediately selected for play once it is clicked.
 
