@@ -46,6 +46,10 @@ Use the following index to get to where you want to be:
 
 These options control the overall look and feel of the card.
 
+### How it Looks
+
+<img src="images/ConfigurationOptions/general_options.png?v01_20240510">
+
 ### `entity_id` Media Player Entity Id
 SoundTouchPlus media player entity id that will be used to retrieve data from the SoundTouch device.  
 
@@ -94,6 +98,7 @@ The following values are allowed:
 - `presets` Presets section will be displayed.
 - `recents` Recently Played section will be displayed.
 - `pandorastations` Pandora Stations section will be displayed.
+- `player` Media Player section (future enhancement - currently unsupported).
 
 _YAML Example - All Sections_  
 This will enable the Presets, Recently Played, and Pandora Station sections of the card.
@@ -154,6 +159,10 @@ width: fill
 ## Preset Section Options
 
 These options control the look and feel of the Presets section of the card.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/preset_options.png?v01_20240510">
 
 ### `presetBrowserItemsHideSource` Media Browser Hide Source
 Hide source titles displayed for Preset media browser items.
@@ -238,6 +247,10 @@ presetBrowserTitle: '"{player.name}" Presets'
 
 These options control the look and feel of the Recently Played section of the card.
 
+### How it Looks
+
+<img src="images/ConfigurationOptions/recently_played_options.png?v01_20240510">
+
 ### `recentBrowserItemsHideSource` Media Browser Hide Source
 Hide source titles displayed for Recently Played media browser items.
 
@@ -320,6 +333,10 @@ recentBrowserTitle: '"{player.name}" Recently Played'
 ## Pandora Section Options
 
 These options control the look and feel of the Pandora section of the card.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/pandora_options.png?v01_20240510">
 
 ### `pandoraBrowserItemsHideTitle` Media Browser Hide Titles
 Hide titles displayed for Pandora media browser items.
