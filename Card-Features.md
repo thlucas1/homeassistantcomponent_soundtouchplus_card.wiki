@@ -38,8 +38,8 @@ Here are a few features of the media browser:
 
 - supports custom image url's based on the track title, so that you can manually override the image that is displayed for a named track if you like.  This also works well for recently played items, as the SoundTouch device automatically removes cover art image url's from the recently played list due to copyright agreements with the various music services.
 
-_Figure 1a - Media Items Icon Format_
+_Figure 1a - Media Items Icon Format_  
 <img src="images/CardFeatures/media_items_icon_format.png?v01_20240510">
 
-_Figure 1b - Media Items List Format_
+_Figure 1b - Media Items List Format_  
 <img src="images/CardFeatures/media_items_list_format.png?v01_20240510">
