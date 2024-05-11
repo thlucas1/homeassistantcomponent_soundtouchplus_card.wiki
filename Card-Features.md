@@ -9,13 +9,22 @@ Features and functionality index.
 
 
 ## Card Layout
-Ccard layout is comprised of a header, content, and footer areas.  
 
-- __Header__ : This area is used to display a title that represents the card as a whole (e.g. "My SoundTouch Info").  The header will not be shown if the title content is empty or not configured.
+Card layout is comprised of a header, content, and footer areas.  
 
-- __Content__ : This area is used to display selected section content.
+### Header Area
 
-- __Footer__ : This area is used to display section selection icons if multiple sections of the card are enabled.  The footer will not be shown if only one section is selected.
+This area is used to display a title that represents the card as a whole (e.g. "My SoundTouch Info").  
+The header will not be shown if the title content is empty or [not configured](./Configuration-Options.md#title-title-text).
+
+### Content Area
+
+This area is used to display selected section content.  Please refer to the [Section Content](#section-content) topic below for more details about the different sections.
+
+### Footer Area
+
+This area is used to display section selection icons if multiple sections of the card are enabled.  
+The footer will not be shown if only one section is selected.
 
 
 ## Section Content
@@ -28,21 +37,17 @@ A single section can be enabled in the card, which will only show content for th
 
  By default, the Presets and Recently Played sections of the card are enabled.
 
- The following is a detailed explanation of the individual sections.
-
-* [Pandora Stations](#pandora-stations)
-* [Presets](#presets)
-* [Recently Played](#recently-played)
-* [Media Browser](#media-browser)
-
+ The following are detailed explanations of the individual sections.
 
 ### Pandora Stations Section
 
-You must have the Pandora Music Service configured on the SoundTouch device in order for the card to access Pandora.  The Pandora Music Service can be added and configured via the Bose SoundTouch App.  
+This section will display Station favorites from the Pandora music service.
 
-The card accesses Pandora via the SoundTouch device - there is no direct communication from the card to Pandora.  The SoundTouch device limits you to one Pandora account per device, so you must use THAT account when accessing Pandora.
+You must have the Pandora music service configured on the SoundTouch device in order for the card to access Pandora Stations.  The Pandora music service can be added and configured via the Bose SoundTouch App.  The SoundTouch device limits you to one Pandora music service user account per device, which must match the [Pandora source account configured](Configuration-Options#pandorasourceaccount-source-account) in the card.
 
-Pandora Stations are retrieved from the SoundTouch device using the `PANDORA` source.  The stations are retrieved in real time by the device (not cached), so any stations you just added via the web or mobile player should show up immediately upon the next refresh of the list.
+The card accesses the Pandora music service via the SoundTouch device.  There is no direct communication from the card to the Pandora music service; the SoundTouch device makes requests to and receives responses from the Pandora music service.
+
+Pandora Stations are retrieved from the SoundTouch device using the `PANDORA` source.  The stations are retrieved in real time by the device (not cached), so any stations you just added via the Pandora web or mobile player should show up immediately upon the next refresh of the media list in the card.
 
 Pandora Stations are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
