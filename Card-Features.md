@@ -60,7 +60,7 @@ Presets can be set via the SoundTouch App, or by pressing a physical button on t
 
 Presets are retrieved from the SoundTouch device using the SoundTouchPlus [preset_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-preset-list) service.  The presets are retrieved in real time by the device (not cached), so any preset changes you just made via the SoundTouch App or from the device should show up immediately.  The card will also update if the SoundTouchPlus integration detects a preset list change in real-time (e.g. when a preset is set via the SoundTouch App, or physical button press).
 
-Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPreset` in order for it to be stored as a preset.
+Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPresetable` in order for it to be stored as a preset.
 
 
 ### Recently Played Section
