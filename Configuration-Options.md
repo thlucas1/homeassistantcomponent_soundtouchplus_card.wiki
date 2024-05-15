@@ -7,35 +7,50 @@ There are a few assumptions to be made when perusing this document:
 
 Use the following index to get to where you want to be:
 * [General Options](#general-options)
-  * [`entity_id` Media Player Entity Id](#entity_id-media-player-entity-id)
-  * [`height` Card Height](#height-card-height)
-  * [`sections` Card Sections](#sections-card-sections)
-  * [`title` Title Text](#title-title-text)
-  * [`width` Card Width](#width-card-width)
+  * [`entity_id`](#entity_id-media-player-entity-id) Media Player Entity Id
+  * [`height`](#height-card-height) Card Height
+  * [`sections`](#sections-card-sections) Card Sections
+  * [`title`](#title-title-text) Title Text
+  * [`width`](#width-card-width) Card Width
+
+* [Player Options](#player-section-options)
+  * [Header Area Options](#player-header-status-area-options)
+    * [`playerHeaderTitle`](#playerheadertitle-section-title) Section Title
+    * [`playerHeaderArtistTrack`](#playerheaderartisttrack-artist-and-track-info) Artist and Track Info
+    * [`playerHeaderAlbum`](#playerheaderalbum-album-name-info) Album Name Info
+    * [`playerHeaderNoMediaPlayingText`](#playerheadernomediaplayingtext-no-media-info) No Media Info
+    * [`playerHeaderHideProgressBar`](#playerheaderhideprogressbar-hide-progress-bar) Hide Progress Bar
+    * [`playerHeaderHide`](#playerheaderhide-hide-status-area) Hide Status Area
+  * [Media Controls Area Options](#player-header-media-controls-area-options)
+    * [`playerControlsHideShuffle`](#playercontrolshideshuffle-hide-shuffle-control) Hide Shuffle Control
+    * [`playerControlsHide`](#playercontrolshide-hide-media-controls) Hide Media Controls
+  * [Volume Controls Area Options](#player-header-volume-controls-area-options)
+    * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute-hide-volume-mute-control) Hide Volume Mute Control
+    * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
 
 * [Preset Section Options](#preset-section-options)
-  * [`presetBrowserItemsHideSource` Media Browser Hide Source](#presetbrowseritemshidesource-media-browser-hide-source)
-  * [`presetBrowserItemsHideTitle` Media Browser Hide Title](#presetbrowseritemshidetitle-media-browser-hide-titles)
-  * [`presetBrowserItemsPerRow` Media Browser Items Per Row](#presetbrowseritemsperrow-media-browser-items-per-row)
-  * [`presetBrowserSubTitle` Section Sub-Title](#presetbrowsersubtitle-section-sub-title)
-  * [`presetBrowserTitle` Section Title](#presetbrowsertitle-section-title)
+  * [`presetBrowserItemsHideSource`](#presetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
+  * [`presetBrowserItemsHideTitle`](#presetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
+  * [`presetBrowserItemsPerRow`](#presetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
+  * [`presetBrowserSubTitle`](#presetbrowsersubtitle-section-sub-title) Section Sub-Title
+  * [`presetBrowserTitle`](#presetbrowsertitle-section-title) Section Title
 
 * [Recently Played Section Options](#recently-played-section-options)
-  * [`recentBrowserItemsHideSource` Media Browser Hide Source](#recentbrowseritemshidesource-media-browser-hide-source)
-  * [`recentBrowserItemsHideTitle` Media Browser Hide Title](#recentbrowseritemshidetitle-media-browser-hide-titles)
-  * [`recentBrowserItemsPerRow` Media Browser Items Per Row](#recentbrowseritemsperrow-media-browser-items-per-row)
-  * [`recentBrowserSubTitle` Section Sub-Title](#recentbrowsersubtitle-section-sub-title)
-  * [`recentBrowserTitle` Section Title](#recentbrowsertitle-section-title)
+  * [`recentBrowserItemsHideSource`](#recentbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
+  * [`recentBrowserItemsHideTitle`](#recentbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
+  * [`recentBrowserItemsPerRow`](#recentbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
+  * [`recentBrowserSubTitle`](#recentbrowsersubtitle-section-sub-title) Section Sub-Title
+  * [`recentBrowserTitle`](#recentbrowsertitle-section-title) Section Title
 
 * [Pandora Options](#pandora-section-options)
-  * [`pandoraBrowserItemsHideTitle` Media Browser Hide Title](#pandorabrowseritemshidetitle-media-browser-hide-titles)
-  * [`pandoraBrowserItemsPerRow` Media Browser Items Per Row](#pandorabrowseritemsperrow-media-browser-items-per-row)
-  * [`pandoraBrowserSubTitle` Section Sub-Title](#pandorabrowsersubtitle-section-sub-title)
-  * [`pandoraBrowserTitle` Section Title](#pandorabrowsertitle-section-title)
-  * [`pandoraSourceAccount` Source Account](#pandorasourceaccount-section-title)
+  * [`pandoraBrowserItemsHideTitle`](#pandorabrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
+  * [`pandoraBrowserItemsPerRow`](#pandorabrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
+  * [`pandoraBrowserSubTitle`](#pandorabrowsersubtitle-section-sub-title) Section Sub-Title
+  * [`pandoraBrowserTitle`](#pandorabrowsertitle-section-title) Section Title
+  * [`pandoraSourceAccount`](#pandorasourceaccount-section-title) Source Account
 
 * [Manual Configuration Options](#manual-configuration-options)
-  * [`customImageUrls` Custom Image URL's](#customimageurls-custom-image-urls)
+  * [`customImageUrls`](#customimageurls-custom-image-urls) Custom Image URL's
 
 * [Title Formatter Options](#media-player-override-parameters)
 
@@ -123,7 +138,7 @@ Title that is displayed at the top of the card, above the section area.
 - required: false
 - default: none
 
-Omit this parameter to hide the card title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -153,6 +168,175 @@ width: 40.5
 Renders the card with a width of 100%.
 ```
 width: fill
+```  
+
+## Player Section Options
+
+These options control the look and feel of the Player section of the card.  This section is comprised of 3 control areas: header status, media controls, and volume controls.
+
+### Player Header Status Area Options
+
+The following document the options for the Header Status area of the Player section.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/player_header_status_options.png?v01_20240510">
+
+### `playerHeaderTitle` Section Title
+Title displayed in the header area of the Player section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Player`
+```
+playerHeaderTitle: '"{player.name}" Player'
+```  
+
+### `playerHeaderArtistTrack` Artist and Track Info
+Artist and Track info displayed in the header area of the Player section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the currently playing artist and media track title.  
+Renders the following:  `Kutless - What Faith Can Do`
+```
+playerHeaderArtistTrack: '{player.media_artist} - {player.media_title}'
+```  
+
+### `playerHeaderAlbum` Album Name Info
+Album info displayed in the header area of the Player section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the currently playing media album name.  
+Renders the following:  `It is Well (Expanded Edition)`
+```
+playerHeaderAlbum: '{player.media_album_name}'
+```  
+
+### `playerHeaderNoMediaPlayingText` No Media Info
+Text to display in the header area of the Player section form when no media is currently playing.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to display the default 'No Media Playing' value.
+
+_YAML Example_  
+Display the specified text if no media is currently playing.  
+```
+playerHeaderNoMediaPlayingText: 'No Media is Currently Playing'
+```  
+
+### `playerHeaderHideProgressBar` Hide Progress Bar
+Hide progress bar in the header area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerHeaderHideProgressBar: false
+```  
+
+### `playerHeaderHide` Hide Status Area
+Hide header area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerHeaderHide: false
+```  
+
+### Player Header Media Controls Area Options
+
+The following document the options for the Media Controls area of the Player section.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/player_header_mediacontrols_options.png?v01_20240510">
+
+### `playerControlsHideShuffle` Hide Shuffle Control
+Hide shuffle button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideShuffle: false
+```  
+
+### `playerControlsHide` Hide Media Controls
+Hide controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHide: false
+```  
+
+### Player Header Volume Controls Area Options
+
+The following document the options for the Volume Controls area of the Player section.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/player_header_volumecontrols_options.png?v01_20240510">
+
+### `playerVolumeControlsHideMute` Hide Volume Mute Control
+Hide mute button in the volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHideMute: false
+```  
+
+### `playerVolumeControlsHide` Hide All Volume Controls
+Hide volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHide: false
 ```  
 
 
@@ -213,7 +397,7 @@ Sub-Title displayed at the top of the Preset media browser section form.
 - required: false
 - default: none
 
-Omit this parameter to hide the section sub-title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -231,7 +415,7 @@ Title displayed at the top of the Preset media browser section form.
 - required: false
 - default: none
 
-Omit this parameter to hide the section title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -300,7 +484,7 @@ Sub-Title displayed at the top of the Recently Played media browser section form
 - required: false
 - default: none
 
-Omit this parameter to hide the section sub-title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -318,7 +502,7 @@ Title displayed at the top of the Recently Played media browser section form.
 - required: false
 - default: none
 
-Omit this parameter to hide the section title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -375,7 +559,7 @@ Sub-Title displayed at the top of the Pandora media browser section form.
 - required: false
 - default: none
 
-Omit this parameter to hide the section sub-title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
@@ -393,7 +577,7 @@ Title displayed at the top of the Pandora media browser section form.
 - required: false
 - default: none
 
-Omit this parameter to hide the section title display area.  
+Omit this parameter to hide the display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 

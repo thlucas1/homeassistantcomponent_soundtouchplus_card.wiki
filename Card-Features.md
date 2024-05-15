@@ -2,6 +2,7 @@ Features and functionality index.
 
 * [Card Layout](#card-layout)
 * [Section Content](#section-content)
+  * [Player](#player-section)
   * [Pandora Stations](#pandora-stations-section)
   * [Presets](#presets-section)
   * [Recently Played](#recently-played-section)
@@ -38,6 +39,14 @@ A single section can be enabled in the card, which will only show content for th
  By default, the Presets and Recently Played sections of the card are enabled.
 
  The following are detailed explanations of the individual sections.
+
+### Player Section
+
+This section will display information about the media content that is currently playin, as well as the ability to control playback.
+
+The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, and repeat.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or hide / show individual control buttons as desired.
+
+The following controls are available for controlling volume: mute, and a slider control to adjust volume to any amount between 0-100.  The volume controls area can be completely hidden, or hide / show individual volume control buttons as desired.
 
 ### Pandora Stations Section
 
