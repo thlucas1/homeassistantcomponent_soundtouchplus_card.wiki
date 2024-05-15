@@ -14,7 +14,7 @@ Use the following index to get to where you want to be:
   * [`width`](#width-card-width) Card Width
 
 * [Player Options](#player-section-options)
-  * [Header Area Options](#player-header-status-area-options)
+  * [Header Status Area Options](#player-header-status-area-options)
     * [`playerHeaderTitle`](#playerheadertitle-section-title) Section Title
     * [`playerHeaderArtistTrack`](#playerheaderartisttrack-artist-and-track-info) Artist and Track Info
     * [`playerHeaderAlbum`](#playerheaderalbum-album-name-info) Album Name Info
@@ -180,6 +180,7 @@ The following document the options for the Header Status area of the Player sect
 
 ### How it Looks
 
+TODO - update image.
 <img src="images/ConfigurationOptions/player_header_status_options.png?v01_20240510">
 
 ### `playerHeaderTitle` Section Title
@@ -281,6 +282,7 @@ The following document the options for the Media Controls area of the Player sec
 
 ### How it Looks
 
+TODO - update image.
 <img src="images/ConfigurationOptions/player_header_mediacontrols_options.png?v01_20240510">
 
 ### `playerControlsHideShuffle` Hide Shuffle Control
@@ -313,6 +315,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
+TODO - update image.
 <img src="images/ConfigurationOptions/player_header_volumecontrols_options.png?v01_20240510">
 
 ### `playerVolumeControlsHideMute` Hide Volume Mute Control
