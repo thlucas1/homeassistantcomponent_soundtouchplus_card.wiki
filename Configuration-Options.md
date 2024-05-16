@@ -14,21 +14,29 @@ Use the following index to get to where you want to be:
   * [`width`](#width-card-width) Card Width
 
 * [Player Options](#player-section-options)
+
   * [Header Status Area Options](#player-header-status-area-options)
+
+    * [`playerHeaderBackgroundOpacity`](#playerheaderbackgroundopacity-header-background-opacity) Header Background Opacity
     * [`playerHeaderTitle`](#playerheadertitle-section-title) Section Title
     * [`playerHeaderArtistTrack`](#playerheaderartisttrack-artist-and-track-info) Artist and Track Info
     * [`playerHeaderAlbum`](#playerheaderalbum-album-name-info) Album Name Info
     * [`playerHeaderNoMediaPlayingText`](#playerheadernomediaplayingtext-no-media-info) No Media Info
     * [`playerHeaderHideProgressBar`](#playerheaderhideprogressbar-hide-progress-bar) Hide Progress Bar
     * [`playerHeaderHide`](#playerheaderhide-hide-status-area) Hide Status Area
+  
   * [Media Controls Area Options](#player-header-media-controls-area-options)
+
+    * [`playerControlsBackgroundOpacity`](#playercontrolsbackgroundopacity-controls-background-opacity) Controls Background Opacity
     * [`playerControlsHidePlayPause`](#playercontrolshideplaypause-hide-play-pause-control) Hide Play Pause Control
     * [`playerControlsHideRepeat`](#playercontrolshiderepeat-hide-repeat-control) Hide Repeat Control
     * [`playerControlsHideShuffle`](#playercontrolshideshuffle-hide-shuffle-control) Hide Shuffle Control
     * [`playerControlsHideTrackNext`](#playercontrolshidetracknext-hide-next-track-control) Hide Next Track Control
     * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev-hide-previous-track-control) Hide Previous Track Control
     * [`playerControlsHide`](#playercontrolshide-hide-media-controls) Hide Media Controls
+
   * [Volume Controls Area Options](#player-header-volume-controls-area-options)
+
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute-hide-volume-mute-control) Hide Volume Mute Control
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower-hide-power-control) Hide Power Control
     * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
@@ -187,6 +195,18 @@ The following document the options for the Header Status area of the Player sect
 
 TODO - update image.
 <img src="images/ConfigurationOptions/player_header_status_options.png?v01_20240510">
+
+### `playerHeaderBackgroundOpacity` Header Background Opacity
+Opacity value for the header area background of the Player section form.
+
+- type: float
+- required: false
+- default: 0.4
+
+_YAML Example_  
+```
+playerHeaderBackgroundOpacity: 0.6
+```  
 
 ### `playerHeaderTitle` Section Title
 Title displayed in the header area of the Player section form.
@@ -370,6 +390,18 @@ The following document the options for the Volume Controls area of the Player se
 
 TODO - update image.
 <img src="images/ConfigurationOptions/player_header_volumecontrols_options.png?v01_20240510">
+
+### `playerControlsBackgroundOpacity` Controls Background Opacity
+Opacity value for the controls area background of the Player section form.
+
+- type: float
+- required: false
+- default: 0.4
+
+_YAML Example_  
+```
+playerControlsBackgroundOpacity: 0.6
+```  
 
 ### `playerVolumeControlsHideMute` Hide Volume Mute Control
 Hide mute button in the volume controls area of the Player section form.
