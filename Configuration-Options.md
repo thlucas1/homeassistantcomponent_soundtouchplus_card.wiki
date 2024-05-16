@@ -30,6 +30,7 @@ Use the following index to get to where you want to be:
     * [`playerControlsHide`](#playercontrolshide-hide-media-controls) Hide Media Controls
   * [Volume Controls Area Options](#player-header-volume-controls-area-options)
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute-hide-volume-mute-control) Hide Volume Mute Control
+    * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower-hide-power-control) Hide Power Control
     * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
 
 * [Preset Section Options](#preset-section-options)
@@ -380,6 +381,18 @@ Hide mute button in the volume controls area of the Player section form.
 _YAML Example_  
 ```
 playerVolumeControlsHideMute: false
+```  
+
+### `playerVolumeControlsHidePower` Hide Power Control
+Hide power button in the volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHidePower: false
 ```  
 
 ### `playerVolumeControlsHide` Hide All Volume Controls
