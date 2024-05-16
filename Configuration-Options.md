@@ -22,7 +22,11 @@ Use the following index to get to where you want to be:
     * [`playerHeaderHideProgressBar`](#playerheaderhideprogressbar-hide-progress-bar) Hide Progress Bar
     * [`playerHeaderHide`](#playerheaderhide-hide-status-area) Hide Status Area
   * [Media Controls Area Options](#player-header-media-controls-area-options)
+    * [`playerControlsHidePlayPause`](#playercontrolshideplaypause-hide-play-pause-control) Hide Play Pause Control
+    * [`playerControlsHideRepeat`](#playercontrolshiderepeat-hide-repeat-control) Hide Repeat Control
     * [`playerControlsHideShuffle`](#playercontrolshideshuffle-hide-shuffle-control) Hide Shuffle Control
+    * [`playerControlsHideTrackNext`](#playercontrolshidetracknext-hide-next-track-control) Hide Next Track Control
+    * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev-hide-previous-track-control) Hide Previous Track Control
     * [`playerControlsHide`](#playercontrolshide-hide-media-controls) Hide Media Controls
   * [Volume Controls Area Options](#player-header-volume-controls-area-options)
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute-hide-volume-mute-control) Hide Volume Mute Control
@@ -276,7 +280,7 @@ _YAML Example_
 playerHeaderHide: false
 ```  
 
-### Player Header Media Controls Area Options
+### Player Media Controls Area Options
 
 The following document the options for the Media Controls area of the Player section.
 
@@ -284,6 +288,30 @@ The following document the options for the Media Controls area of the Player sec
 
 TODO - update image.
 <img src="images/ConfigurationOptions/player_header_mediacontrols_options.png?v01_20240510">
+
+### `playerControlsHidePlayPause` Hide Play Pause Control
+Hide play / pause button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHidePlayPause: false
+```  
+
+### `playerControlsHideRepeat` Hide Repeat Control
+Hide repeat button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideRepeat: false
+```  
 
 ### `playerControlsHideShuffle` Hide Shuffle Control
 Hide shuffle button in the controls area of the Player section form.
@@ -295,6 +323,30 @@ Hide shuffle button in the controls area of the Player section form.
 _YAML Example_  
 ```
 playerControlsHideShuffle: false
+```  
+
+### `playerControlsHideTrackNext` Hide Next Track Control
+Hide next track button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideTrackNext: false
+```  
+
+### `playerControlsHideTrackPrev` Hide Previous Track Control
+Hide previous track button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideTrackPrev: false
 ```  
 
 ### `playerControlsHide` Hide Media Controls
