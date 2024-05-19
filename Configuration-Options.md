@@ -193,8 +193,7 @@ The following document the options for the Header Status area of the Player sect
 
 ### How it Looks
 
-TODO - update image.
-<img src="images/ConfigurationOptions/player_header_status_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/player_header_options.png?v01_20240510">
 
 ### `playerHeaderBackgroundOpacity` Header Background Opacity
 Opacity value for the header area background of the Player section form.
@@ -307,8 +306,7 @@ The following document the options for the Media Controls area of the Player sec
 
 ### How it Looks
 
-TODO - update image.
-<img src="images/ConfigurationOptions/player_header_mediacontrols_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/player_controls_options.png?v01_20240510">
 
 ### `playerControlsHidePlayPause` Hide Play Pause Control
 Hide play / pause button in the controls area of the Player section form.
@@ -388,20 +386,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-TODO - update image.
-<img src="images/ConfigurationOptions/player_header_volumecontrols_options.png?v01_20240510">
-
-### `playerControlsBackgroundOpacity` Controls Background Opacity
-Opacity value for the controls area background of the Player section form.
-
-- type: float
-- required: false
-- default: 0.4
-
-_YAML Example_  
-```
-playerControlsBackgroundOpacity: 0.6
-```  
+<img src="images/ConfigurationOptions/player_volume_options.png?v01_20240510">
 
 ### `playerVolumeControlsHideMute` Hide Volume Mute Control
 Hide mute button in the volume controls area of the Player section form.
@@ -437,6 +422,18 @@ Hide volume controls area of the Player section form.
 _YAML Example_  
 ```
 playerVolumeControlsHide: false
+```  
+
+### `playerControlsBackgroundOpacity` Controls Background Opacity
+Opacity value for the controls area background of the Player section form.
+
+- type: float
+- required: false
+- default: 0.4
+
+_YAML Example_  
+```
+playerControlsBackgroundOpacity: 0.6
 ```  
 
 
