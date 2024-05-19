@@ -5,11 +5,13 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 
 # Index
 * [Panel Configurations](#panel-configurations)
+  * [Player](#player-panel-card)
   * [Pandora Stations](#pandora-stations-panel-card)
   * [Presets](#presets-panel-card)
   * [Recently Played](#recently-played-panel-card)
 
 * [Masonry Configurations](#masonry-configurations)
+  * [Player](#player-masonry-card)
   * [Pandora Stations](#pandora-stations-masonry-card)
   * [Presets](#presets-masonry-card)
   * [Recently Played](#recently-played-masonry-card)
