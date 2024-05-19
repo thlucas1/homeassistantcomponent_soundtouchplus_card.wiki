@@ -743,11 +743,19 @@ customImageUrls:
 
 ## Title Formatter Options
 
-The following keywords can be specified in various title fields, and are replace with equivalent values from various sources.
+The following keywords can be specified in various title fields, and are replaced with equivalent values from various sources.
 
-- `{player.name}` media player friendly name (e.g. "LivingRoom Soundbar").
+- `{player.name}` media player name (e.g. "LivingRoom Soundbar").
+- `{player.friendly_name}` media player friendly name (e.g. "LivingRoom Soundbar").
+- `{player.media_album_name}` currently playing media content album name (e.g. "It Is Well").
+- `{player.media_artist}` currently playing media content artist (e.g. "Kutless").
+- `{player.media_title}` currently playing media content title (e.g. "What Faith Can Do").
+- `{player.media_track}` currently playing media content track, varies by music service (e.g. "01", "What Faith Can Do", etc).
+- `{player.source}` media player current source name (e.g. "Spotify (youraccount)").
+- `{player.source_noaccount}` media player current source name (e.g. "Spotify").
 - `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
 - `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
+- `{player.soundtouchplus_recents_cache_lastupdated}` Date and Time the recents list cache was last refreshed from the local file system.
 - `{lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
 - `{config.pandorasourceaccount}` - Pandora source account named defined in the configuration.
 
