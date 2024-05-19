@@ -18,6 +18,33 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 ## Panel Configurations
 The following cards are configured using the dashboard `Panel (1 card)` view type.
 
+### Player Panel Card
+Displays the Player in a full-width panel.
+
+### How it Looks
+<img src="images/UIDashboards/panel_player.png?v01_20240318">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+sections:
+  - player
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+width: fill
+height: fill
+playerHeaderTitle: '{player.name}'
+playerHeaderArtistTrack: '{player.media_artist} - {player.media_title}'
+playerHeaderAlbum: '{player.media_album_name}'
+playerHeaderNoMediaPlayingText: no media is playing
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/default.png
+```
+
 ### Pandora Stations Panel Card
 Displays your Pandora Stations in a full-width panel.
 
@@ -117,6 +144,31 @@ customImageUrls:
 
 ## Masonry Configurations
 The following cards are configured using the dashboard `Masonry` view type.
+
+### Player Masonry Card
+Displays the Player in a card with default dimensions.
+
+### How it Looks
+<img src="images/UIDashboards/masonry_player.png?v01_20240319">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+sections:
+  - player
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+playerHeaderTitle: '{player.name}'
+playerHeaderArtistTrack: '{player.media_artist} - {player.media_title}'
+playerHeaderAlbum: '{player.media_album_name}'
+playerHeaderNoMediaPlayingText: no media is playing
+customImageUrls:
+  default: /local/images/soundtouchplus_card_customimages/empty_preset.png
+```
 
 ### Pandora Stations Masonry Card
 Displays your Pandora Stations in a card with default dimensions.
