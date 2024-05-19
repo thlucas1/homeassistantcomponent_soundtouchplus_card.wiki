@@ -174,7 +174,7 @@ customImageUrls:
 Displays your Pandora Stations in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/masonry_pandora.png?v01_20240510">   
+<img src="images/UIDashboards/masonry_pandora.png?v01_20240511">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
@@ -232,7 +232,7 @@ customImageUrls:
 Displays your Recently Played media items in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/masonry_recently_played.png?v01_20240317">   
+<img src="images/UIDashboards/masonry_recently_played.png?v01_20240319">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
