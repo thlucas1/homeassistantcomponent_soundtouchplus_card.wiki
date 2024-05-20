@@ -65,7 +65,7 @@ Use the following index to get to where you want to be:
 * [Manual Configuration Options](#manual-configuration-options)
   * [`customImageUrls`](#customimageurls-custom-image-urls) Custom Image URL's
 
-* [Title Formatter Options](#media-player-override-parameters)
+* [Title Formatter Options](#title-formatter-options)
 
 * [Troubleshooting](#troubleshooting)
 
