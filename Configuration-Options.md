@@ -270,6 +270,8 @@ Text to display in the header area of the Player section form when no media is c
 
 Omit this parameter to display the default 'No Media Playing' value.
 
+This value supports [Title Formatter Options](#title-formatter-options).
+
 _YAML Example_  
 Display the specified text if no media is currently playing.  
 ```
@@ -756,6 +758,7 @@ The following keywords can be specified in various title fields, and are replace
 - `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
 - `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
 - `{player.soundtouchplus_recents_cache_lastupdated}` Date and Time the recents list cache was last refreshed from the local file system.
+- `{player.state}` media player current state (e.g. "playing", "off", etc).
 - `{config.pandorasourceaccount}` - Pandora source account named defined in the configuration.
 - `{medialist.lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
 - `{medialist.itemcount}` Number of items in the media list.
