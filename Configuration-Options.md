@@ -41,12 +41,19 @@ Use the following index to get to where you want to be:
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower-hide-power-control) Hide Power Control
     * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
 
-* [Preset Section Options](#preset-section-options)
+* [Device Preset Section Options](#device-preset-section-options)
   * [`presetBrowserItemsHideSource`](#presetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
   * [`presetBrowserItemsHideTitle`](#presetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
   * [`presetBrowserItemsPerRow`](#presetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
   * [`presetBrowserSubTitle`](#presetbrowsersubtitle-section-sub-title) Section Sub-Title
   * [`presetBrowserTitle`](#presetbrowsertitle-section-title) Section Title
+
+* [User Preset Section Options](#user-preset-section-options)
+  * [`userPresetBrowserItemsHideSource`](#userpresetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
+  * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
+  * [`userPresetBrowserItemsPerRow`](#userpresetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
+  * [`userPresetBrowserSubTitle`](#userpresetbrowsersubtitle-section-sub-title) Section Sub-Title
+  * [`userPresetBrowserTitle`](#userpresetbrowsertitle-section-title) Section Title
 
 * [Recently Played Section Options](#recently-played-section-options)
   * [`recentBrowserItemsHideSource`](#recentbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
@@ -439,16 +446,16 @@ playerControlsBackgroundOpacity: 0.6
 ```  
 
 
-## Preset Section Options
+## Device Preset Section Options
 
-These options control the look and feel of the Presets section of the card.
+These options control the look and feel of the Device Presets section of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/preset_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/preset_options_device.png?v01_20240609">
 
 ### `presetBrowserItemsHideSource` Media Browser Hide Source
-Hide source titles displayed for Preset media browser items.
+Hide source titles displayed for media browser items.
 
 - type: boolean
 - required: false
@@ -460,7 +467,7 @@ presetBrowserItemsHideSource: false
 ```  
 
 ### `presetBrowserItemsHideTitle` Media Browser Hide Titles
-Hide titles displayed for Preset media browser items.
+Hide titles displayed for media browser items.
 
 - type: boolean
 - required: false
@@ -474,7 +481,7 @@ presetBrowserItemsHideTitle: false
 ```  
 
 ### `presetBrowserItemsPerRow` Media Browser Items per Row
-Number of items to display in a single row of the Preset media browser section form.
+Number of items to display in a single row of the media browser section form.
 
 - type: integer
 - required: false
@@ -490,7 +497,7 @@ presetBrowserItemsPerRow: 3
 ```  
 
 ### `presetBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the Preset media browser section form.
+Sub-Title displayed at the top of the media browser section form.
 
 - type: string
 - required: false
@@ -508,7 +515,7 @@ presetBrowserSubTitle: last updated on {player.soundtouchplus_presets_lastupdate
 ```  
 
 ### `presetBrowserTitle` Section Title
-Title displayed at the top of the Preset media browser section form.
+Title displayed at the top of the media browser section form.
 
 - type: string
 - required: false
@@ -520,9 +527,96 @@ This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Presets`
+Renders the following:  `"Bose-ST10-1" Device Presets`
 ```
-presetBrowserTitle: '"{player.name}" Presets'
+presetBrowserTitle: '"{player.name}" Device Presets'
+```  
+
+
+## User Preset Section Options
+
+These options control the look and feel of the User Presets section of the card.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/preset_options_user.png?v01_20240609">
+
+### `userPresetBrowserItemsHideSource` Media Browser Hide Source
+Hide source titles displayed for media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+userPresetBrowserItemsHideSource: false
+```  
+
+### `userPresetBrowserItemsHideTitle` Media Browser Hide Titles
+Hide titles displayed for media browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+userPresetBrowserItemsHideTitle: false
+```  
+
+### `userPresetBrowserItemsPerRow` Media Browser Items per Row
+Number of items to display in a single row of the media browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+userPresetBrowserItemsPerRow: 3
+```  
+
+### `userPresetBrowserSubTitle` Section Sub-Title
+Sub-Title displayed at the top of the media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when the media list was retrieved from the configuration.  
+Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
+```
+userPresetBrowserSubTitle: last updated on { medialist.lastupdatedon }
+```  
+
+### `userPresetBrowserTitle` Section Title
+Title displayed at the top of the media browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" User Presets`
+```
+userPresetBrowserTitle: '"{player.name}" User Presets'
 ```  
 
 
@@ -663,10 +757,10 @@ Omit this parameter to hide the display area.
 This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
-Display the specified text along with the formatted date time of when the Pandora media list was last refreshed.  
+Display the specified text along with the formatted date time of when the media list was last refreshed.  
 Renders the following:  `refreshed on 5/10/2024, 10:43:20 AM`
 ```
-pandoraBrowserSubTitle: refreshed on {lastupdatedon}
+pandoraBrowserSubTitle: refreshed on {medialist.lastupdatedon}
 ```  
 
 ### `pandoraBrowserTitle` Section Title

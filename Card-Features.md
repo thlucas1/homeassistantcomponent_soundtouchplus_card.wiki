@@ -4,7 +4,7 @@ Features and functionality index.
 * [Section Content](#section-content)
   * [Player](#player-section)
   * [Pandora Stations](#pandora-stations-section)
-  * [Presets](#presets-section)
+  * [Device Presets](#device-presets-section)
   * [Recently Played](#recently-played-section)
 * [Media Browser](#media-browser)
 
@@ -36,7 +36,7 @@ Multiple sections can be enabled in the card, but only one section is displayed 
 
 A single section can be enabled in the card, which will only show content for that section.This configuration allows you to show the different sections next to each other (in a horizontal stack lets say) by adding multiple instances of the card with different sections enabled.
 
- By default, the Presets and Recently Played sections of the card are enabled.
+ By default, the Device Presets and Recently Played sections of the card are enabled.
 
  The following are detailed explanations of the individual sections.
 
@@ -63,15 +63,24 @@ Pandora Stations are retrieved from the SoundTouch device using the `PANDORA` so
 Pandora Stations are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
 
-### Presets Section
+### Device Presets Section
 
 This section will display Presets that are stored on the SoundTouch device.
 
-Presets can be set via the SoundTouch App, or by pressing a physical button on the device (if the model supports it).
+Device Presets can be set via the SoundTouch App, or by pressing a physical button on the device (if the model supports it).
 
-Presets are retrieved from the SoundTouch device using the SoundTouchPlus [preset_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-preset-list) service.  The presets are retrieved in real time by the device (not cached), so any preset changes you just made via the SoundTouch App or from the device should show up immediately.  The card will also update if the SoundTouchPlus integration detects a preset list change in real-time (e.g. when a preset is set via the SoundTouch App, or physical button press).
+Device Presets are retrieved from the SoundTouch device using the SoundTouchPlus [preset_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-preset-list) service.  The presets are retrieved in real time by the device (not cached), so any preset changes you just made via the SoundTouch App or from the device should show up immediately.  The card will also update if the SoundTouchPlus integration detects a preset list change in real-time (e.g. when a preset is set via the SoundTouch App, or physical button press).
 
-Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPresetable` in order for it to be stored as a preset.
+Device Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPresetable` in order for it to be stored as a preset.
+
+
+### User Presets Section
+
+This section will display User Presets that are defined in the card configuration.
+
+User Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
+
+Please refer to the [User Preset Configuration]() wiki document for examples of how to define user preset content items.
 
 
 ### Recently Played Section
@@ -91,7 +100,7 @@ Here are a few features of the media browser:
 
 - supports item click functionality to play the given content.  The item is immediately selected for play once it is clicked.
 
-- supports item click and hold functionality for some section types.  For example, the Presets media browser allows a preset to be set to the currently playing media by clicking and holding the preset slot item for @ 2 seconds.
+- supports item click and hold functionality for some section types.  For example, the Device Presets media browser allows a preset to be set to the currently playing media by clicking and holding the preset slot item for @ 2 seconds.
 
 - supports both icon (see Figure 1a) and list (see Figure 1b) formats.  For the icon format, the number of icons in the row is configurable.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.
 
