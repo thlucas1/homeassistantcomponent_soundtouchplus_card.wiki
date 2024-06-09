@@ -7,13 +7,14 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
 * [Panel Configurations](#panel-configurations)
   * [Player](#player-panel-card)
   * [Pandora Stations](#pandora-stations-panel-card)
-  * [Presets](#presets-panel-card)
+  * [Device Presets](#device-presets-panel-card)
   * [Recently Played](#recently-played-panel-card)
 
 * [Masonry Configurations](#masonry-configurations)
   * [Player](#player-masonry-card)
   * [Pandora Stations](#pandora-stations-masonry-card)
-  * [Presets](#presets-masonry-card)
+  * [Device Presets](#device-presets-masonry-card)
+  * [User Presets](#user-presets-masonry-card)
   * [Recently Played](#recently-played-masonry-card)
 
 
@@ -78,11 +79,11 @@ customImageUrls:
   default: /local/images/soundtouchplus_card_customimages/default.png
 ```
 
-### Presets Panel Card
-Displays your Presets in a full-width panel.
+### Device Presets Panel Card
+Displays your Device Presets in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/panel_presets.png?v01_20240317">   
+<img src="images/UIDashboards/panel_presets_device.png?v01_20240609">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -199,11 +200,11 @@ customImageUrls:
   default: /local/images/soundtouchplus_card_customimages/default.png
 ```
 
-### Presets Masonry Card
-Displays your Presets in a card with default dimensions.
+### Device Presets Masonry Card
+Displays your Device Presets in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/masonry_presets.png?v01_20240317">   
+<img src="images/UIDashboards/masonry_presets_device.png?v01_20240609">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -228,6 +229,42 @@ customImageUrls:
   empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
   My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
+```
+
+### User Presets Masonry Card
+Displays your User Presets in a card with default dimensions.
+
+### How it Looks
+<img src="images/UIDashboards/masonry_presets_user.png?v01_20240609">   
+
+### Card Definition YAML
+Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
+
+Please refer to the [User Preset Configuration](Configuration-Options#user-preset-section-options) wiki document for examples of how to define user preset content items.
+
+You will need to make the following changes to the YAML:
+- change `media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID` to your SoundTouchPlus player entity_id (e.g. `media_player.livingroom_soundbar`)
+
+```
+type: custom:soundtouchplus-card
+entity: media_player.YOUR_SOUNDTOUCHPLUS_PLAYER_ENTITY_ID
+sections:
+  - presets
+userPresetBrowserTitle: User Presets
+userPresetBrowserSubTitle: >-
+  refreshed on {medialist.lastupdatedon} ({medialist.itemcount} items)
+userPresetBrowserItemsPerRow: 4
+userPresetBrowserItemsHideTitle: false
+userPresetBrowserItemsHideSource: false
+userPresets:
+  - ContentItem:
+      Name: K-Love Radio
+      ContainerArt: >-
+        http://cdn-profiles.tunein.com/s33828/images/logog.png?t=637986894890000000
+      Location: /v1/playback/station/s33828
+      Source: TUNEIN
+      TypeValue: stationurl
+... truncated for brevity
 ```
 
 ### Recently Played Masonry Card
