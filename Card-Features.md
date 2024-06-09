@@ -80,7 +80,7 @@ This section will display User Presets that are defined in the card configuratio
 
 User Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
-Please refer to the [User Preset Configuration]() wiki document for examples of how to define user preset content items.
+Please refer to the [User Preset Configuration](Configuration-Options#user-preset-section-options) wiki document for examples of how to define user preset content items.
 
 
 ### Recently Played Section
