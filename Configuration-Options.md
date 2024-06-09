@@ -54,6 +54,7 @@ Use the following index to get to where you want to be:
   * [`userPresetBrowserItemsPerRow`](#userpresetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
   * [`userPresetBrowserSubTitle`](#userpresetbrowsersubtitle-section-sub-title) Section Sub-Title
   * [`userPresetBrowserTitle`](#userpresetbrowsertitle-section-title) Section Title
+  * [`userPresets`](#userpresets-user-preset-content-items) User Preset Content Items
 
 * [Recently Played Section Options](#recently-played-section-options)
   * [`recentBrowserItemsHideSource`](#recentbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
@@ -617,6 +618,56 @@ Display the specified text along with the name of the media player.
 Renders the following:  `"Bose-ST10-1" User Presets`
 ```
 userPresetBrowserTitle: '"{player.name}" User Presets'
+```  
+
+### `userPresets` User Preset Content Items
+Media content item entries that represent the content to play.
+
+- type: array of ContentItemParent objects.
+- required: false
+- default: none
+
+Omit this parameter to not define any user presets.
+
+_YAML Example_  
+The following tries to document the various popular sources that are available to play content from.  
+This is by no means a complete list.  
+Substitute your user-specific information in the various items (e.g. "yourSpotifyUserId" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
+```
+userPresets:
+  - ContentItem:
+      Name: K-Love Radio
+      ContainerArt: http://cdn-profiles.tunein.com/s33828/images/logog.png?t=637986894890000000
+      Location: /v1/playback/station/s33828
+      Source: TUNEIN
+      TypeValue: stationurl
+  - ContentItem:
+      Name: Spotify Playlist Daily Mix 1
+      ContainerArt: https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default
+      Location: spotify:playlist:37i9dQZF1E39vTG3GurFPW
+      Source: SPOTIFY
+      SourceAccount: yourSpotifyUserId
+      TypeValue: uri
+  - ContentItem:
+      Name: Spotify Artist Mercy Me
+      ContainerArt: https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b
+      Location: spotify:artist:6APm8EjxOHSYM5B4i3vT3q
+      Source: SPOTIFY
+      SourceAccount: yourSpotifyUserId
+      TypeValue: uri
+  - ContentItem:
+      Name: Spotify Album Welcome to the New
+      ContainerArt: https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b
+      Location: spotify:album:6vc9OTcyd3hyzabCmsdnwE
+      Source: SPOTIFY
+      SourceAccount: yourSpotifyUserId
+      TypeValue: uri
+  - ContentItem:
+      Name: Pandora Zach Williams Radio
+      ContainerArt: https://content-images.p-cdn.com/images/8b/a1/c6/4f/b1984bf7881e1e207790968b/_500W_500H.jpg
+      Location: 126740707481236361
+      Source: PANDORA
+      SourceAccount: yourPandoraUserId
 ```  
 
 
