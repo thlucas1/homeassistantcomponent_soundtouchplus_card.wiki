@@ -685,8 +685,8 @@ userPresets:
       TypeValue: uri
   - ContentItem:
       Name: Pandora Zach Williams Radio
-      ContainerArt: https://content-images.p-cdn.com/images/8b/a1/c6/4f/b1984bf7881e1e207790968b/_500W_500H.jpg
-      Location: 126740707481236361
+      ContainerArt: 'https://content-images.p-cdn.com/images/68/88/0d/fb/aed34095a11118d2aa7b02a2/_500W_500H.jpg'
+      Location: '126740707481236361'
       Source: PANDORA
       SourceAccount: yourPandoraUserId
   - ContentItem:
