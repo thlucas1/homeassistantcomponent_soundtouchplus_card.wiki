@@ -85,7 +85,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/general_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/general_editor_options.png?v01_20240510">
 
 ### `entity_id` Media Player Entity Id
 SoundTouchPlus media player entity id that will be used to retrieve data from the SoundTouch device.  
