@@ -664,9 +664,9 @@ userPresets:
       SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
-      Name: Spotify Track Flawless
-      ContainerArt: 'https://i.scdn.co/image/ab67616d0000b2734e3dd900c3352f0ad34fbdd7'
-      Location: 'spotify:track:1kWUud3vY5ij5r62zxpTRy'
+      Name: Track I Still Believe
+      ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0'
+      Location: 'spotify:track:3EtOah8NqZ1FqpQR837v0z'
       Source: SPOTIFY
       SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
@@ -766,9 +766,9 @@ Substitute your user-specific information in the various items (e.g. "yourSpotif
   },
   {
     "ContentItem": {
-      "Name": "Track Flawless",
-      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b2734e3dd900c3352f0ad34fbdd7",
-      "Location": "spotify:track:1kWUud3vY5ij5r62zxpTRy",
+      "Name": "Track I Still Believe",
+      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0",
+      "Location": "spotify:track:3EtOah8NqZ1FqpQR837v0z",
       "Source": "SPOTIFY",
       "SourceAccount": "yourSpotifySourceAccount",
       "TypeValue": "uri"
