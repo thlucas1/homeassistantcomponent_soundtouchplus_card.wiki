@@ -706,7 +706,7 @@ userPresets:
 ```  
 
 ### `userPresetsFile` User Preset Content Items File
-Media content item entries that represent the content to play, stored in a JSON file format.  Use this options if you wish to share your presets among multiple card definitions.
+Media content item entries that represent the content to play, stored in a JSON file format.  Use this option if you wish to share your presets among multiple card definitions.
 
 - type: array of ContentItemParent objects in JSON format
 - required: false
