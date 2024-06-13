@@ -1023,7 +1023,8 @@ The value array is comprised of `title:value` sub-items:
 The following special titles are available, and apply to various [section content](Card-Features#section-content):
 - `default` - media browser image to display when no image is present.
 - `empty preset` - media browser image to display for empty presets in the Preset section.
-- `playerBackground` - background image to display for the Player section.  
+- `playerBackground` - background image to display for the Player section when the player is powered on.  
+- `playerOffBackground` - background image to display for the Player section when the player is powered off.  
 
 _YAML Example_  
 Provide custom images for the following track titles:
