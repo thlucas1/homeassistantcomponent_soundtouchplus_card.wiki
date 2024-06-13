@@ -55,6 +55,7 @@ Use the following index to get to where you want to be:
   * [`userPresetBrowserSubTitle`](#userpresetbrowsersubtitle-section-sub-title) Section Sub-Title
   * [`userPresetBrowserTitle`](#userpresetbrowsertitle-section-title) Section Title
   * [`userPresets`](#userpresets-user-preset-content-items) User Preset Content Items
+  * [`userPresetsFile`](#userpresetsfile-user-preset-content-items-file) User Preset Content Items File
 
 * [Recently Played Section Options](#recently-played-section-options)
   * [`recentBrowserItemsHideSource`](#recentbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
@@ -632,7 +633,7 @@ Omit this parameter to not define any user presets.
 _YAML Example_  
 The following tries to document the various popular sources that are available to play content from.  
 This is by no means a complete list.  
-Substitute your user-specific information in the various items (e.g. "yourSpotifyUserId" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
+Substitute your user-specific information in the various items (e.g. "yourSpotifySourceAccount" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
 ```
 userPresets:
   - ContentItem:
@@ -646,42 +647,42 @@ userPresets:
       ContainerArt: 'https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default'
       Location: 'spotify:playlist:37i9dQZF1E39vTG3GurFPW'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Spotify Artist Mercy Me
       ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b'
       Location: 'spotify:artist:6APm8EjxOHSYM5B4i3vT3q'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Spotify Album Welcome to the New
       ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b'
       Location: 'spotify:album:6vc9OTcyd3hyzabCmsdnwE'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Spotify Track Flawless
       ContainerArt: 'https://i.scdn.co/image/ab67616d0000b2734e3dd900c3352f0ad34fbdd7'
       Location: 'spotify:track:1kWUud3vY5ij5r62zxpTRy'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Spotify Episode We Can Do Hard Things
       ContainerArt: 'https://i.scdn.co/image/ab6765630000ba8a31936fcc7887c8a10ba9af9d'
       Location: 'spotify:episode:3tWDribcG7X5Q6KBx8xupp'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Spotify Podcast K-Love On The Mic
       ContainerArt: 'https://i.scdn.co/image/206f1a5d5e27e9516a5c0cdb06ee3ae079a78ac9'
       Location: 'spotify:show:39EidgdUzHLZ1Wab01NiGk'
       Source: SPOTIFY
-      SourceAccount: yourSpotifyUserId
+      SourceAccount: yourSpotifySourceAccount
       TypeValue: uri
   - ContentItem:
       Name: Pandora Zach Williams Radio
@@ -703,6 +704,126 @@ userPresets:
       SourceAccount: '3f205110-4a57-4e91-810a-ad949d25abb2'
       TypeValue: album
 ```  
+
+### `userPresetsFile` User Preset Content Items File
+Media content item entries that represent the content to play, stored in a JSON file format.  Use this options if you wish to share your presets among multiple card definitions.
+
+- type: array of ContentItemParent objects in JSON format
+- required: false
+- default: none
+
+Omit this parameter to not define any user presets in a file.
+
+_YAML Example_  
+This will look for the file in your HA configration directory (e.g. where configuration.yaml resides) `www` folder: `/config/www/soundtouchplus/userpresets.json`.
+```
+userPresetsFile: /local/soundtouchplus/userpresets.json
+```
+_JSON File Example_  
+The following tries to document the various popular sources that are available to play content from.  
+This is by no means a complete list.  
+Substitute your user-specific information in the various items (e.g. "yourSpotifySourceAccount" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
+```
+[
+  {
+    "ContentItem": {
+      "Name": "K-Love Radio",
+      "ContainerArt": "http://cdn-profiles.tunein.com/s33828/images/logog.png?t=637986894890000000",
+      "Location": "/v1/playback/station/s33828",
+      "Source": "TUNEIN",
+      "TypeValue": "stationurl"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Playlist Daily Mix 1",
+      "ContainerArt": "https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default",
+      "Location": "spotify:playlist:37i9dQZF1E39vTG3GurFPW",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Artist Mercy Me",
+      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b",
+      "Location": "spotify:artist:6APm8EjxOHSYM5B4i3vT3q",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Album Welcome to the New",
+      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b",
+      "Location": "spotify:album:6vc9OTcyd3hyzabCmsdnwE",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Track Flawless",
+      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b2734e3dd900c3352f0ad34fbdd7",
+      "Location": "spotify:track:1kWUud3vY5ij5r62zxpTRy",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Episode We Can Do Hard Things",
+      "ContainerArt": "https://i.scdn.co/image/ab6765630000ba8a31936fcc7887c8a10ba9af9d",
+      "Location": "spotify:episode:3tWDribcG7X5Q6KBx8xupp",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Podcast K-Love On The Mic",
+      "ContainerArt": "https://i.scdn.co/image/206f1a5d5e27e9516a5c0cdb06ee3ae079a78ac9",
+      "Location": "spotify:show:39EidgdUzHLZ1Wab01NiGk",
+      "Source": "SPOTIFY",
+      "SourceAccount": "yourSpotifySourceAccount",
+      "TypeValue": "uri"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "Zach Williams Radio",
+      "ContainerArt": "https://content-images.p-cdn.com/images/68/88/0d/fb/aed34095a11118d2aa7b02a2/_500W_500H.jpg",
+      "Location": "126740707481236361",
+      "Source": "PANDORA",
+      "SourceAccount": "yourPandoraUserId"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "NAS Album",
+      "ContainerArt": "http://192.168.1.1:10243/WMPNSSv4/2050238549/0_N18xMTRlOGRlOS00MDE5.jpg?albumArt=true",
+      "Location": "7_11412345",
+      "Source": "STORED_MUSIC",
+      "SourceAccount": "d09708a1-5953-44bc-a413-123456789012/0"
+    }
+  },
+  {
+    "ContentItem": {
+      "Name": "DLNA Album",
+      "ContainerArt": "http://192.168.1.1:8085/v1/albums/983/image?_=1&amp;w=62",
+      "Location": "album:983",
+      "Source": "LOCAL_MUSIC",
+      "SourceAccount": "3f205110-4a57-4e91-810a-ad949d25abb2",
+      "TypeValue": "album"
+    }
+  }
+]
+```
 
 
 ## Recently Played Section Options
