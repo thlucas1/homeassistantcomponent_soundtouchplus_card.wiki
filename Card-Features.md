@@ -27,6 +27,9 @@ This area is used to display selected section content.  Please refer to the [Sec
 This area is used to display section selection icons if multiple sections of the card are enabled.  
 The footer will not be shown if only one section is selected.
 
+#### How It Looks
+<img src="images/CardFeatures/footer_icons_masonry.png?v01_20240609">   
+
 
 ## Section Content
 
@@ -40,20 +43,30 @@ A single section can be enabled in the card, which will only show content for th
 
  The following are detailed explanations of the individual sections.
 
+
 ### Player Section
 
 This section will display information about the media content that is currently playing, as well as the ability to control playback.
 
+#### How It Looks (Masonry Format)
+<img src="images/UIDashboards/player_nofooter_masonry.png?v01_20240609">   
+
+#### How It Works
 The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, and repeat.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or hide / show individual control buttons as desired.
 
-The following volume related controls are available: mute, and a slider control to adjust volume to any amount between 0-100.  The volume controls area can be completely hidden, or hide / show individual volume control buttons as desired.
+The following volume related controls are available: mute, and a slider control to adjust volume to any amount between 0 - 100 percent.  The volume controls area can be completely hidden, or hide / show individual volume control buttons as desired.
 
 You can also control the background opacity of the header status area and the controls area.
+
 
 ### Pandora Stations Section
 
 This section will display Station favorites from the Pandora music service.
 
+#### How It Looks (Panel Format)
+<img src="images/UIDashboards/pandora_nofooter_panel.png?v01_20240609">   
+
+#### How It Works
 You must have the Pandora music service configured on the SoundTouch device in order for the card to access Pandora Stations.  The Pandora music service can be added and configured via the Bose SoundTouch App.  The SoundTouch device limits you to one Pandora music service user account per device, which must match the [Pandora source account configured](Configuration-Options#pandorasourceaccount-source-account) in the card.
 
 The card accesses the Pandora music service via the SoundTouch device.  There is no direct communication from the card to the Pandora music service; the SoundTouch device makes requests to and receives responses from the Pandora music service.
@@ -67,6 +80,10 @@ Pandora Stations are presented to the user in a [Media Browser](#media-browser) 
 
 This section will display Presets that are stored on the SoundTouch device.
 
+#### How It Looks (Panel Format)
+<img src="images/UIDashboards/presets_device_nofooter_panel.png?v01_20240609">   
+
+#### How It Works
 Device Presets can be set via the SoundTouch App, or by pressing a physical button on the device (if the model supports it).
 
 Device Presets are retrieved from the SoundTouch device using the SoundTouchPlus [preset_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-preset-list) service.  The presets are retrieved in real time by the device (not cached), so any preset changes you just made via the SoundTouch App or from the device should show up immediately.  The card will also update if the SoundTouchPlus integration detects a preset list change in real-time (e.g. when a preset is set via the SoundTouch App, or physical button press).
@@ -78,6 +95,10 @@ Device Presets are presented to the user in a [Media Browser](#media-browser) fo
 
 This section will display User Presets that are defined in the card configuration.
 
+#### How It Looks (Panel Format)
+<img src="images/UIDashboards/presets_user_nofooter_panel.png?v01_20240609">   
+
+#### How It Works
 User Presets are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
 
 Please refer to the [User Preset Configuration](Configuration-Options#user-preset-section-options) wiki document for examples of how to define user preset content items.
@@ -87,6 +108,10 @@ Please refer to the [User Preset Configuration](Configuration-Options#user-prese
 
 This section will display Recently Played items that are stored on the SoundTouch device.
 
+#### How It Looks (Panel Format)
+<img src="images/UIDashboards/recentlyplayed_nofooter_panel.png?v01_20240609">   
+
+#### How It Works
 Recently Played items are retrieved from the SoundTouch device using the SoundTouchPlus [recent_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-recent-list) service.  The items are retrieved in real time by the device (not cached).  The card will also update if the SoundTouchPlus integration detects a recently played list change in real-time.
 
 Recently played items are presented to the user in a [Media Browser](#media-browser) format.  An item may be selected for play immediately by clicking on the item.
@@ -106,8 +131,10 @@ Here are a few features of the media browser:
 
 - supports custom image url's based on the track title, so that you can manually override the image that is displayed for a named track if you like.  This also works well for recently played items, as the SoundTouch device automatically removes cover art image url's from the recently played list due to copyright agreements with the various music services.
 
+#### How It Looks - Icons (Masonry Format)
 _Figure 1a - Media Items Icon Format_  
 <img src="images/CardFeatures/media_items_icon_format.png?v01_20240510">
 
+#### How It Looks - List (Masonry Format)
 _Figure 1b - Media Items List Format_  
 <img src="images/CardFeatures/media_items_list_format.png?v01_20240510">
