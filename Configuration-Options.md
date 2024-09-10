@@ -17,7 +17,7 @@ Use the following index to get to where you want to be:
 
   * [Header Status Area Options](#player-header-status-area-options)
 
-    * [`playerHeaderBackgroundOpacity`](#playerheaderbackgroundopacity-header-background-opacity) Header Background Opacity
+    * [`playerHeaderBackgroundColor`](#playerheaderbackgroundcolor-header-background-color) Header Background Color
     * [`playerHeaderTitle`](#playerheadertitle-section-title) Section Title
     * [`playerHeaderArtistTrack`](#playerheaderartisttrack-artist-and-track-info) Artist and Track Info
     * [`playerHeaderAlbum`](#playerheaderalbum-album-name-info) Album Name Info
@@ -27,7 +27,7 @@ Use the following index to get to where you want to be:
   
   * [Media Controls Area Options](#player-header-media-controls-area-options)
 
-    * [`playerControlsBackgroundOpacity`](#playercontrolsbackgroundopacity-controls-background-opacity) Controls Background Opacity
+    * [`playerControlsBackgroundColor`](#playercontrolsbackgroundcolor-controls-background-color) Controls Background Color
     * [`playerControlsHidePlayPause`](#playercontrolshideplaypause-hide-play-pause-control) Hide Play Pause Control
     * [`playerControlsHideRepeat`](#playercontrolshiderepeat-hide-repeat-control) Hide Repeat Control
     * [`playerControlsHideShuffle`](#playercontrolshideshuffle-hide-shuffle-control) Hide Shuffle Control
@@ -204,16 +204,17 @@ The following document the options for the Header Status area of the Player sect
 
 <img src="images/ConfigurationOptions/player_header_options.png?v01_20240510">
 
-### `playerHeaderBackgroundOpacity` Header Background Opacity
-Opacity value for the header area background of the Player section form.
+### `playerHeaderBackgroundColor` Header Background Color
+Color value for the Player header area background gradient, in #HHRRGGBB format.  
+Specify 'transparent' to hide the background area.  
 
-- type: float
+- type: string
 - required: false
-- default: 0.4
+- default: '#000000bb'
 
 _YAML Example_  
 ```
-playerHeaderBackgroundOpacity: 0.6
+playerHeaderBackgroundColor: transparent
 ```  
 
 ### `playerHeaderTitle` Section Title
@@ -435,18 +436,18 @@ _YAML Example_
 playerVolumeControlsHide: false
 ```  
 
-### `playerControlsBackgroundOpacity` Controls Background Opacity
-Opacity value for the controls area background of the Player section form.
+### `playerControlsBackgroundColor` Controls Background Color
+Color value for the Player controls area background gradient, in #HHRRGGBB format.  
+Specify 'transparent' to hide the background area.  
 
-- type: float
+- type: string
 - required: false
-- default: 0.4
+- default: '#000000bb'
 
 _YAML Example_  
 ```
-playerControlsBackgroundOpacity: 0.6
+playerControlsBackgroundColor: transparent
 ```  
-
 
 ## Device Preset Section Options
 
