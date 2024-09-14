@@ -41,6 +41,12 @@ Use the following index to get to where you want to be:
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower-hide-power-control) Hide Power Control
     * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
 
+* [Sources Section Options](#sources-section-options)
+  * [`sourceBrowserItemsHideTitle`](#sourcebrowseritemshidetitle-browser-hide-titles) Browser Hide Title
+  * [`sourceBrowserItemsPerRow`](#sourcebrowseritemsperrow-browser-items-per-row) Browser Items Per Row
+  * [`sourceBrowserSubTitle`](#sourcebrowsersubtitle-section-sub-title) Section Sub-Title
+  * [`sourceBrowserTitle`](#sourcebrowsertitle-section-title) Section Title
+
 * [Device Preset Section Options](#device-preset-section-options)
   * [`presetBrowserItemsHideSource`](#presetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
   * [`presetBrowserItemsHideTitle`](#presetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
@@ -448,6 +454,82 @@ _YAML Example_
 ```
 playerControlsBackgroundColor: transparent
 ```  
+
+
+## Sources Section Options
+
+These options control the look and feel of the Sources section of the card.
+
+### How it Looks
+
+<img src="images/ConfigurationOptions/sources_options.png?v01_20240913">
+
+### `sourceBrowserItemsHideTitle` Browser Hide Titles
+Hide titles displayed for Sources browser items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+sourceBrowserItemsHideTitle: false
+```  
+
+### `sourceBrowserItemsPerRow` Browser Items per Row
+Number of items to display in a single row of the Sources browser section form.
+
+- type: integer
+- required: false
+- default: 3
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+sourceBrowserItemsPerRow: 3
+```  
+
+### `sourceBrowserSubTitle` Section Sub-Title
+Sub-Title displayed at the top of the Sources browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the formatted date time of when the Sources list was last updated on the device.  
+Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
+```
+sourceBrowserSubTitle: last updated on {medialist.lastupdatedon}
+```  
+
+### `sourceBrowserTitle` Section Title
+Title displayed at the top of the Sources browser section form.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Sources`
+```
+sourceBrowserTitle: '"{player.name}" Sources'
+```  
+
 
 ## Device Preset Section Options
 
