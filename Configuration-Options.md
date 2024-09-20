@@ -91,7 +91,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/general_editor_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/general_editor_options.png?v01_20240919">
 
 ### `entity_id` Media Player Entity Id
 SoundTouchPlus media player entity id that will be used to retrieve data from the SoundTouch device.  
@@ -208,7 +208,7 @@ The following document the options for the Header Status area of the Player sect
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_header_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/player_header_options.png?v01_20240919">
 
 ### `playerHeaderBackgroundColor` Header Background Color
 Color value for the Player header area background gradient, in #HHRRGGBB format.  
@@ -324,7 +324,7 @@ The following document the options for the Media Controls area of the Player sec
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_controls_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/player_controls_options.png?v01_20240919">
 
 ### `playerControlsHidePlayPause` Hide Play Pause Control
 Hide play / pause button in the controls area of the Player section form.
@@ -404,7 +404,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_volume_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/player_volume_options.png?v01_20240919">
 
 ### `playerVolumeControlsHideMute` Hide Volume Mute Control
 Hide mute button in the volume controls area of the Player section form.
@@ -462,7 +462,7 @@ These options control the look and feel of the Sources section of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/sources_options.png?v01_20240913">
+<img src="images/ConfigurationOptions/sources_options.png?v01_20240919">
 
 ### `sourceBrowserItemsHideTitle` Browser Hide Titles
 Hide titles displayed for Sources browser items.
@@ -537,7 +537,7 @@ These options control the look and feel of the Device Presets section of the car
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/preset_options_device.png?v01_20240609">
+<img src="images/ConfigurationOptions/preset_options_device.png?v01_20240919">
 
 ### `presetBrowserItemsHideSource` Media Browser Hide Source
 Hide source titles displayed for media browser items.
@@ -624,7 +624,7 @@ These options control the look and feel of the User Presets section of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/preset_options_user.png?v01_20240609">
+<img src="images/ConfigurationOptions/preset_options_user.png?v01_20240919">
 
 ### `userPresetBrowserItemsHideSource` Media Browser Hide Source
 Hide source titles displayed for media browser items.
@@ -915,7 +915,7 @@ These options control the look and feel of the Recently Played section of the ca
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/recently_played_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/recently_played_options.png?v01_20240919">
 
 ### `recentBrowserItemsHideSource` Media Browser Hide Source
 Hide source titles displayed for Recently Played media browser items.
@@ -1002,7 +1002,7 @@ These options control the look and feel of the Pandora section of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/pandora_options.png?v01_20240510">
+<img src="images/ConfigurationOptions/pandora_options.png?v01_20240919">
 
 ### `pandoraBrowserItemsHideTitle` Media Browser Hide Titles
 Hide titles displayed for Pandora media browser items.
@@ -1171,11 +1171,11 @@ The `SoundTouchPlus media player entity id not configured` message appears when 
 
 To fix, select a value from the [Media Player Entity Id](#entity_id-media-player-entity-id) selection box, or supply a valid `entity_id` option keyword.
 
-<img src="images/ConfigurationOptions/error_entityid_not_configured.png?v01_20240510">
+<img src="images/ConfigurationOptions/error_entityid_not_configured.png?v01_20240919">
 
 ### Error - Pandora user account not configured
 The `Pandora user account not configured` message appears in the Pandora section's media list when a valid Pandora user account value has not been set.  If entered manually, the user account value must match what is configured on the SoundTouch device.
 
 To fix, select a value from the [Pandora Source Account](#pandorasourceaccount-source-account) selection box, or supply a valid `pandoraSourceAccount` option keyword.
 
-<img src="images/ConfigurationOptions/error_pandora_user_not_configured.png?v01_20240510">
+<img src="images/ConfigurationOptions/error_pandora_user_not_configured.png?v01_20240919">

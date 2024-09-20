@@ -17,6 +17,8 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
   * [User Presets](#user-presets-masonry-card)
   * [Recently Played](#recently-played-masonry-card)
 
+* [Card Picker Dialog]()
+
 
 ## Panel Configurations
 The following cards are configured using the dashboard `Panel (1 card)` view type.
@@ -25,7 +27,7 @@ The following cards are configured using the dashboard `Panel (1 card)` view typ
 Displays the Player in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/player_nofooter_panel.png?v01_20240318">   
+<img src="images/UIDashboards/player_nofooter_panel.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -52,7 +54,7 @@ customImageUrls:
 Displays your Pandora Stations in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/pandora_nofooter_panel.png?v01_20240317">   
+<img src="images/UIDashboards/pandora_nofooter_panel.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -83,7 +85,7 @@ customImageUrls:
 Displays your Device Presets in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/presets_device_nofooter_panel.png?v01_20240609">   
+<img src="images/UIDashboards/presets_device_nofooter_panel.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -116,7 +118,7 @@ customImageUrls:
 Displays your User Presets in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/presets_user_nofooter_panel.png?v01_20240609">   
+<img src="images/UIDashboards/presets_user_nofooter_panel.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -152,7 +154,7 @@ userPresets:
 Displays your Recently Played media items in a full-width panel.
 
 ### How it Looks
-<img src="images/UIDashboards/recentlyplayed_nofooter_panel.png?v01_20240317">   
+<img src="images/UIDashboards/recentlyplayed_nofooter_panel.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -188,7 +190,7 @@ The following cards are configured using the dashboard `Masonry` view type.
 Displays the Player in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/player_nofooter_masonry.png?v01_20240319">   
+<img src="images/UIDashboards/player_nofooter_masonry.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
@@ -213,7 +215,7 @@ customImageUrls:
 Displays your Pandora Stations in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/pandora_nofooter_masonry.png?v01_20240511">   
+<img src="images/UIDashboards/pandora_nofooter_masonry.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
@@ -240,7 +242,7 @@ customImageUrls:
 Displays your Device Presets in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/presets_device_nofooter_masonry.png?v01_20240609">   
+<img src="images/UIDashboards/presets_device_nofooter_masonry.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -271,7 +273,7 @@ customImageUrls:
 Displays your User Presets in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/presets_user_nofooter_masonry.png?v01_20240609">   
+<img src="images/UIDashboards/presets_user_nofooter_masonry.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Panel (1 card)`.  
@@ -307,7 +309,7 @@ userPresets:
 Displays your Recently Played media items in a card with default dimensions.
 
 ### How it Looks
-<img src="images/UIDashboards/recentlyplayed_nofooter_masonry.png?v01_20240319">   
+<img src="images/UIDashboards/recentlyplayed_nofooter_masonry.png?v01_20240919">   
 
 ### Card Definition YAML
 Add the following YAML to a dashboard of your choice who's view type is set to `Masonry`.  
@@ -333,3 +335,11 @@ customImageUrls:
   My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
 ```
+
+
+## Card Picker Dialog
+The custom card can be found in the HA Card Picker dialog by searching for `SoundTouch`.  Click on the `Custom: SoundTouchPlus Card` tile to add the card to a dashboard.
+
+### How it Looks
+<img src="images/UIDashboards/card_picker_dialog.png?v01_20240920">   
+
