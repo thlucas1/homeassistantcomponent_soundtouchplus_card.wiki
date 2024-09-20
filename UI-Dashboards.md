@@ -17,7 +17,7 @@ Check out the [Configuration Options page](https://github.com/thlucas1/homeassis
   * [User Presets](#user-presets-masonry-card)
   * [Recently Played](#recently-played-masonry-card)
 
-* [Card Picker Dialog]()
+* [Card Picker Dialog](#card-picker-dialog)
 
 
 ## Panel Configurations
