@@ -1,4 +1,4 @@
-Welcome to the SoundTouchPlus Custom Card for Home Assistant wiki.
+Welcome to the SoundTouchPlus Card custom dashboard for Home Assistant wiki.
 
 Here are a few helpful links to get you started:
 * [Installation Instructions](./Installation-Instructions)
