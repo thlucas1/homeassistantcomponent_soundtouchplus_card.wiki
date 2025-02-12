@@ -7,7 +7,6 @@ Features and functionality index.
   * [Device Presets](#device-presets-section)
   * [Recently Played](#recently-played-section)
   * [User Presets](#user-presets-section)
-* [Media Browser](#media-browser)
 
 
 ## Card Layout
@@ -37,7 +36,7 @@ This area is used to display section selection icons if multiple sections of the
 
 ## Section Content
 
-Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections-card-sections).  
+Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections).  
 
 Multiple sections can be enabled in the card, but only one section is displayed at a time in the content area.  A section is selected for display by clicking on its icon located in the footer area.  In most cases, the section content is not refreshed automatically when you switch to the section; use the section refresh button to refresh the content.
 
@@ -55,7 +54,7 @@ The following are detailed explanations of the individual sections.
   * [Pandora Stations](#pandora-stations-section)
 
 
-### Player Section
+## Player Section
 This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume, mute, and more.
 
 [Configuration options](./Configuration-Options#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
@@ -109,7 +108,7 @@ The source list is retrieved from the SpotifyPlus integration `source_list` attr
 You can activate a desired source by clicking a media list tile image.
 
 
-### Device Presets Section
+## Device Presets Section
 This section will display Presets that are stored on the SoundTouch device, as well as store the currently playing source as a preset.
 
 #### How It Looks (Panel Format)
@@ -129,7 +128,7 @@ Device Presets are retrieved from the SoundTouch device using the SoundTouchPlus
 An item may be selected for play immediately by clicking on the item.  The media browser also supports setting a preset to the currently playing content; simply press and hold a preset item for 2 seconds, then release and the preset will be stored.  Note that the currently playing content item must be marked as `isPresetable` in order for it to be stored as a preset.
 
 
-### User Presets Section
+## User Presets Section
 This section will display User Presets that are defined in the card configuration.
 This section will display a list of user-defined presets.  Note that these presets are not part of your SoundTouch device, but are part of the SoundTouchPlus Card configuration.  They allow you to define frequently used links to favorite content for quick and easy access.
 
@@ -166,7 +165,7 @@ Information details displayed include the following:
 - `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
 
 
-### Recently Played Section
+## Recently Played Section
 This section will display Recently Played items that are stored on the SoundTouch device.
 
 #### How It Looks (Panel Format)
@@ -184,7 +183,7 @@ Recently Played items are retrieved from the SoundTouch device using the SoundTo
 An item may be selected for play immediately by clicking on the item.
 
 
-### Pandora Stations Section
+## Pandora Stations Section
 This section will display Station favorites from the Pandora music service.
 
 #### How It Looks (Panel Format)
