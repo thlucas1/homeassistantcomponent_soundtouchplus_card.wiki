@@ -129,8 +129,7 @@ An item may be selected for play immediately by clicking on the item.  The media
 
 
 ## User Presets Section
-This section will display User Presets that are defined in the card configuration.
-This section will display a list of user-defined presets.  Note that these presets are not part of your SoundTouch device, but are part of the SoundTouchPlus Card configuration.  They allow you to define frequently used links to favorite content for quick and easy access.
+This section will display User Presets that are defined in the card configuration.  Note that these presets are not part of your SoundTouch device, but are part of the SoundTouchPlus Card configuration.  They allow you to define frequently used links to favorite content for quick and easy access.
 
 User-defined presets also support filtering of other section content.  For example, you could configure a user preset to display the recently played section and filter the contents for Spotify sources.
 
