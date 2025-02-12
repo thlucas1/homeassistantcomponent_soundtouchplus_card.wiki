@@ -20,6 +20,9 @@ This area is used to display a title that represents the card as a whole (e.g. "
 
 The header will not be shown if the [title option](./Configuration-Options#title) is empty or not configured.
 
+#### How It Looks
+<img src="images/ui/card_header.png?v01_20240919">   
+
 ### Content Area
 
 This area is used to display selected section content.  Please refer to the [Section Content](#section-content) topic below for more details about the different sections.
@@ -29,7 +32,7 @@ This area is used to display selected section content.  Please refer to the [Sec
 This area is used to display section selection icons if multiple sections of the card are enabled.  The footer will not be shown if only one section is selected.  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
 #### How It Looks
-<img src="images/CardFeatures/footer_icons_masonry.png?v01_20240919">   
+<img src="images/ui/card_footer.png?v01_20240919">   
 
 
 ## Section Content
