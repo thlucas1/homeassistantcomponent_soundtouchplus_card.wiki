@@ -89,6 +89,22 @@ A power on / off button is also available to turn the media player on / off as d
 
 You can also control the background opacity of the header status area and the controls area.
 
+This section also supports actions / information details for devices that support various configuration options.
+
+#### Actions / Information Details - Tone Controls, ST-300 (Masonry Format)  
+<img src="images/ui/masonry/player_tone_controls_st300.png?v01_20250307">   
+
+Note that these options are only available for the ST-300 model.
+
+The SoundTouch ST-300 model supports both audio product tone controls, as well as audio dsp controls.  These allow you to adjust various tone settings for the device.  
+
+#### Actions / Information Details - Tone Controls, ST-10 (Masonry Format)  
+<img src="images/ui/masonry/player_tone_controls_st10.png?v01_20250307">   
+
+Note that these options are only available for the ST-10 model.
+
+The SoundTouch ST-10 model supports bass reduction settings.
+
 
 ## Sources Section
 This section will display the list of available sources on the SoundTouch device.
