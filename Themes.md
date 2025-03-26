@@ -89,6 +89,7 @@ Use the following index to locate the specific card section you would like to th
 | `playerBackgroundImageSize` | `stpc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `stpc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `stpc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
+| `playerControlsIconSize` | `stpc-player-controls-icon-size` | Size of the player media control icons (default `2.0rem`). |
 | `playerControlsIconToggleColor` | `stpc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
 | `playerHeaderTitle1Color` | `stpc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `stpc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
@@ -96,6 +97,8 @@ Use the following index to locate the specific card section you would like to th
 | `playerHeaderTitle2FontSize` | `stpc-player-header-title2-font-size` | Player header title 2 text font-size (default `1.15rem`). |
 | `playerHeaderTitle3Color` | `stpc-player-header-title3-color` | Player header title 3 text color (default `#ffffff`). |
 | `playerHeaderTitle3FontSize` | `stpc-player-header-title3-font-size` | Player header title 3 text font-size (default `1.0rem`). |
+| `playerMinimizedTitleColor` | `stpc-player-minimized-title-color` | Player minimized title text color (default `#ffffff`). |
+| `playerMinimizedTitleFontSize` | `stpc-player-minimized-title-font-size` | Player minimized title text font-size (default `1.0rem`). |
 | `playerProgressLabelColor` | `stpc-player-progress-label-color` | Color of the player progress text labels (default `#ffffff`). |
 | `playerProgressSliderColor` | `stpc-player-progress-slider-color` | Color of the player progress slider bar (default `#2196F3`). |
 | `playerVolumeLabelColor` | `stpc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
