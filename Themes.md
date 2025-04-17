@@ -125,10 +125,12 @@ The following are provided for popular user-defined themes.  Just add the conten
       # SpotifyPlus Card theme customizations (light).
       # -------------------------------------------------------------------------------
       # Card Footer:
-      # comment out the following to use vibrant auto-generated background color:
-      #stpc-card-footer-background-color: var(--card-background-color)
-      #stpc-card-footer-background-image: var(--card-background-color)
-      #stpc-card-footer-color: white
+      # comment out footer-background values to use vibrant auto-generated background color for player section:
+      #stpc-footer-background-color: var(--card-background-color)
+      #stpc-footer-background-image: var(--card-background-color)
+      stpc-footer-icon-color: inherit
+      stpc-footer-icon-color-selected: rgb(33, 150, 243)
+      stpc-footer-icon-size: 1.75rem
       # Media Browser Items:
       stpc-media-browser-section-title-font-size: 1.0rem
       stpc-media-browser-section-subtitle-font-size: 0.85rem
@@ -152,10 +154,12 @@ The following are provided for popular user-defined themes.  Just add the conten
       # SpotifyPlus Card theme customizations (dark).
       # -------------------------------------------------------------------------------
       # Card Footer:
-      # comment out the following to use vibrant auto-generated background color:
-      #stpc-card-footer-background-color: var(--card-background-color)
-      #stpc-card-footer-background-image: var(--card-background-color)
-      #stpc-card-footer-color: var(--primary-text-color)
+      # comment out footer-background values to use vibrant auto-generated background color for player section:
+      #stpc-footer-background-color: var(--card-background-color)
+      #stpc-footer-background-image: var(--card-background-color)
+      stpc-footer-icon-color: inherit
+      stpc-footer-icon-color-selected: rgb(33, 150, 243)
+      stpc-footer-icon-size: 1.75rem
       # Media Browser Items:
       stpc-media-browser-section-title-font-size: 1.0rem
       stpc-media-browser-section-subtitle-font-size: 0.85rem
