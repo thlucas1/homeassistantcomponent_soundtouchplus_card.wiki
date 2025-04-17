@@ -66,9 +66,11 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description  
 | :------------ | :------------------ | :----------  
-| n/a | `stpc-card-footer-background-color` | Card footer area background color; default value is vibrant color, which is set based upon cover art colors. |
-| n/a | `stpc-card-footer-background-image` | Card footer area background image; default value is a gradient, which provides good contrast. |
-| n/a | `stpc-card-footer-color` | Card footer icon foreground color; default value is `inherit`, which is card foreground color value. |
+| `footerBackgroundColor` | `stpc-footer-background-color` | Card footer area background color; default value is vibrant color, which is set based upon cover art colors. |
+| `footerBackgroundImage` | `stpc-footer-background-image` | Card footer area background image; default value is a gradient, which provides good contrast. |
+| `footerIconSize` | `stpc-footer-icon-size` | Size of the card footer area icons (default `1.75rem`) |
+| `footerIconColor` | `stpc-footer-icon-color` | Card footer area icons color (default `inherit`) |
+| `footerIconColorSelected` | `stpc-footer-icon-color-selected` | Card footer area selected icon color (default `--dark-primary-color`) |
 
 ### Theme Variables - Media Browser Sections
 
