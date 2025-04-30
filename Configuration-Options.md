@@ -13,7 +13,6 @@ Use the following index to get to where you want to be.
   * [`sections`](#sections)
   * [`entity_id`](#entity_id)
   * [`title`](#title)
-  * [`footerIconSize`](#footericonsize)
   * [`width`](#width)
   * [`height`](#height)
   * [`touchSupportDisabled`](#touchsupportdisabled)
@@ -187,18 +186,6 @@ Display the specified text along with the media player name.
 Renders the following:  `SoundTouchPlus Card "Office Speaker"`
 ```
 title: SoundTouchPlus Card - "{player.name}"
-```  
-
-### `footerIconSize`
-Size of the icons in the Footer area.
-
-- type: string
-- required: false
-- default: '1.75rem'
-
-_YAML Example_  
-```
-footerIconSize: '3.0rem'
 ```  
 
 ### `width`
