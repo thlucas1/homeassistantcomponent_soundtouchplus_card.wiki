@@ -15,6 +15,7 @@ Use the following index to get to where you want to be.
   * [`title`](#title)
   * [`width`](#width)
   * [`height`](#height)
+  * [`sectionDefault`](#sectiondefault)
   * [`touchSupportDisabled`](#touchsupportdisabled)
 
 * [Player Section Options](#player-section-options)
@@ -116,7 +117,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_general.png?v01_20250211">
+<img src="images/config/editor_general.png?v01_20250430">
 
 ### `sections`
 Controls which sections of the card will be visible.  Values are case-sensitive.
@@ -228,6 +229,25 @@ height: 40.5
 Renders the card with a height of 100%.
 ```
 height: fill
+```  
+
+### `sectionDefault`
+Section of the card to display by default; the specified section value must be a valid section identifier name, and the section must be enabled via the `sections` list.
+
+Value is case-sensitive.
+
+- type: string
+- required: false
+- default: `player`
+
+Refer to the [`sections`](#sections) option for available section values.
+
+The `player` section will be used if no section value is specified.
+
+_YAML Example - User Presets Sections_  
+This will display the User Presets section by default.
+```
+sectionDefault: userpresets
 ```  
 
 ### `touchSupportDisabled`
