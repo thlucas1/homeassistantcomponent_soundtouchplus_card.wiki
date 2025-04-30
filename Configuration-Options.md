@@ -117,7 +117,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_general.png?v01_20250430">
+<img src="images/config/editor_general.png?v01_20250430a">
 
 ### `sections`
 Controls which sections of the card will be visible.  Values are case-sensitive.
