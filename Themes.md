@@ -88,9 +88,9 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
-| [`customImageUrl.playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) | `stpc-player-background-image-off` | Background image to use for the player section when the player state is off; default value is none.|
-| [`customImageUrl.playerIdleBackground`](./Configuration-Options#customimageurls---playeridlebackground) | `stpc-player-background-image-idle` | Background image to use for the player section when the player state is idle; default value is none.|
-| [`customImageUrl.playerBackground`](./Configuration-Options#customimageurls---playerbackground) | `stpc-player-background-image` | Background image to use for the player section when the player state is playing; default value is to use currently playing content cover art.|
+| [`customImageUrls: playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) | `stpc-player-background-image-off` | Background image to use for the player section when the player state is off; default value is none.|
+| [`customImageUrls: playerIdleBackground`](./Configuration-Options#customimageurls---playeridlebackground) | `stpc-player-background-image-idle` | Background image to use for the player section when the player state is idle; default value is none.|
+| [`customImageUrls: playerBackground`](./Configuration-Options#customimageurls---playerbackground) | `stpc-player-background-image` | Background image to use for the player section when the player state is playing; default value is to use currently playing content cover art.|
 | `playerBackgroundImageSize` | `stpc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `stpc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `stpc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
