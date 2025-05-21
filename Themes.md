@@ -23,7 +23,7 @@ _How it Looks_
 ## Theme File Variables
 Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also use [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
 
-Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
+Use the [Theme Variables Index](#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
 
 Use the [Theme Files Index](#theme-files-index) below to find popular Home Assistant theme files that can be updated.
 
@@ -33,14 +33,14 @@ For example if you wanted to change the text color to `red` in the each of the m
   modes:
     light:
       # -------------------------------------------------------------------------------
-      # SpotifyPlus Card theme customizations (light).
+      # SoundTouchPlus Card theme customizations (light).
       # -------------------------------------------------------------------------------
       # Media Browser Sections:
       stpc-media-browser-items-color: red
 #
     dark:
       # -------------------------------------------------------------------------------
-      # SpotifyPlus Card theme customizations (dark).
+      # SoundTouchPlus Card theme customizations (dark).
       # -------------------------------------------------------------------------------
       # Media Browser Sections:
       stpc-media-browser-items-color: red
@@ -78,9 +78,9 @@ Use the following index to locate the specific card section you would like to th
 | :------------ | :------------------ | :---------- |
 | `mediaBrowserSectionTitleFontSize` | `stpc-media-browser-section-title-font-size`| Media browser section title text font-size (default `1.0rem`).|
 | `mediaBrowserSectionSubTitleFontSize` | `stpc-media-browser-section-subtitle-font-size` | Media browser section sub-title text font-size (default `0.85rem`).|
-|  `mediaBrowserItemsSvgIconColor` |`stpc-media-browser-items-svgicon-color`| Media browser svg icon items color (default `#ffffff`).|
-|  `mediaBrowserItemsColor` |`stpc-media-browser-items-color`| Media browser items title and sub-title text colors (default `#ffffff`).|
-|  `mediaBrowserItemsListColor` |`stpc-media-browser-items-list-color`| Media browser items title and sub-title text colors when list is configured for non-icon format (default `#2196F3`).|
+| `mediaBrowserItemsSvgIconColor` | `stpc-media-browser-items-svgicon-color`| Media browser svg icon items color (default `#ffffff`).|
+| `mediaBrowserItemsColor` | `stpc-media-browser-items-color`| Media browser items title and sub-title text colors (default `#ffffff`).|
+| `mediaBrowserItemsListColor` | `stpc-media-browser-items-list-color`| Media browser items title and sub-title text colors when list is configured for non-icon format (default `#2196F3`).|
 | `mediaBrowserItemsTitleFontSize` | `stpc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
 | `mediaBrowserItemsSubTitleFontSize` | `stpc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
@@ -88,6 +88,9 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
+| [`customImageUrl.playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) | `stpc-player-background-image-off` | Background image to use for the player section when the player state is off; default value is none.|
+| [`customImageUrl.playerIdleBackground`](./Configuration-Options#customimageurls---playeridlebackground) | `stpc-player-background-image-idle` | Background image to use for the player section when the player state is idle; default value is none.|
+| [`customImageUrl.playerBackground`](./Configuration-Options#customimageurls---playerbackground) | `stpc-player-background-image` | Background image to use for the player section when the player state is playing; default value is to use currently playing content cover art.|
 | `playerBackgroundImageSize` | `stpc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `stpc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `stpc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
@@ -122,7 +125,7 @@ The following are provided for popular user-defined themes.  Just add the conten
   modes:
     light:
       # -------------------------------------------------------------------------------
-      # SpotifyPlus Card theme customizations (light).
+      # SoundTouchPlus Card theme customizations (light).
       # -------------------------------------------------------------------------------
       # Card Footer:
       # comment out footer-background values to use vibrant auto-generated background color for player section:
@@ -139,6 +142,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       stpc-media-browser-items-title-font-size: 1.0rem
       stpc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
+      #stpc-player-background-image-off: url(/local/soundtouchplus/customimages/playerOffIdleBackground07.png)
+      #stpc-player-background-image-idle: url(/local/soundtouchplus/customimages/playerOffIdleBackground08.png)
+      #stpc-player-background-image: url(/local/soundtouchplus/customimages/playerOffIdleBackground09.png)
+      #stpc-player-background-size: contain
       stpc-player-header-title1-color: white
       stpc-player-header-title1-font-size: 1.0rem
       stpc-player-header-title2-color: white
@@ -151,7 +158,7 @@ The following are provided for popular user-defined themes.  Just add the conten
 #
     dark:
       # -------------------------------------------------------------------------------
-      # SpotifyPlus Card theme customizations (dark).
+      # SoundTouchPlus Card theme customizations (dark).
       # -------------------------------------------------------------------------------
       # Card Footer:
       # comment out footer-background values to use vibrant auto-generated background color for player section:
@@ -168,6 +175,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       stpc-media-browser-items-title-font-size: 1.0rem
       stpc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
+      #stpc-player-background-image-off: url(/local/soundtouchplus/customimages/playerOffIdleBackground04.png)
+      #stpc-player-background-image-idle: url(/local/soundtouchplus/customimages/playerOffIdleBackground05.png)
+      #stpc-player-background-image: url(/local/soundtouchplus/customimages/playerOffIdleBackground06.png)
+      #stpc-player-background-size: contain
       stpc-player-header-title1-color: white
       stpc-player-header-title1-font-size: 1.0rem
       stpc-player-header-title2-color: white
