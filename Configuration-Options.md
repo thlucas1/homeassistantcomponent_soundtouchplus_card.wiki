@@ -70,6 +70,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserTitle`](#userpresetbrowsertitle)
   * [`userPresetsFile`](#userpresetsfile)
   * [`userPresets`](#userpresets)
+  * [`userPresets` (DLNA URL)](#userpresets-dlna-url)
   * [`userPresets` (Filter Section Media)](#userpresets-filter-section-media)
 
 * [Recently Played Section Options](#recently-played-section-options)
@@ -1048,6 +1049,102 @@ userPresets:
     filter_criteria: Spotify
     type: filtersection
 ```  
+
+#### `userPresets` DLNA URL
+This can be used to build presets that play DLNA URL content.
+
+Specify the following parameters to create DLNA URL presets:
+
+* `type` (string)  
+  The type of the preset item; must be `dlnaurl`.
+
+* `artist` (string)  
+  The message text that will appear in the NowPlaying Artist node for source-specific nowPlaying information; if omitted, default is "Unknown Artist".
+
+* `album` (string)  
+  The message text that will appear in the NowPlaying Album node for source-specific nowPlaying information; if omitted, default is "Unknown Album".
+
+* `ContentItem` (ContentItem object)  
+
+  * `Name` (string)  
+    Title that will be displayed in the media browser tile (e.g. "Section Filter").  It is also the message text that will appear in the NowPlaying Track node for source-specific nowPlaying information; if omitted, default is "Unknown Track".
+  * `ContainerArt` (string)  
+    The url of the image to display for the media browser tile.  It is also used as the cover art image that represents the URL for source-specific nowPlaying information; if omitted, default is None.
+  * `Location` (string)  
+    The url to play; HTTPS URL's are not supported by this service due to DLNA restrictions.
+
+_YAML Example_  
+The following documents an example of DLNA URL user presets.
+```
+userPresets:
+  - type: dlnaurl
+    artist_name: Greatest Hits Radio
+    album_name: "70's Classic Hits"
+    ContentItem:
+      Name: 70's Radio
+      ContainerArt: >-
+        https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849d37dd221d8aa1b35c545057
+      Location: http://edge-bauerall-01-gos2.sharp-stream.com/ghr70s.aac
+```
+
+#### `userPresets` Filter Section Media
+This can be used to quickly display a section with the specified filter criteria.  For example, if you listen to numerous sources with "Radio" in the name you can quickly jump to and filter the Recently Played section for those matching titles.
+
+To invoke the filter section functionality for a preset, specify the following parameters:
+
+* `type` (string)  
+  The type of the preset item; must be `filtersection`.
+
+* `filter_section` (string)  
+  Must be one of the following (case-sensitive) values:
+  - `pandorastations` - Pandora Stations
+  - `recents` - Recently Played section
+  - `sources` - Sources section
+  - `userpresets` - User Presets section
+
+* `filter_criteria` (string)  
+  Filter criteria to place in the filter text field of the specified filter section.
+
+* `ContentItem` (ContentItem object)  
+
+  * `Name` (string)  
+    Title that will be displayed in the media browser tile (e.g. "Section Filter").
+  * `ContainerArt` (string)  
+    The url of the image to display for the media browser tile.  
+
+_YAML Example_  
+The following documents an example of user presets that utilizes the filter section functionality.
+```
+userPresets:
+  - type: filtersection
+    filter_section: pandorastations
+    filter_criteria: Radio
+    ContentItem:
+      Name: Pandora Radio
+      ContainerArt: >-
+        https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg
+  - type: filtersection
+    filter_section: recents
+    filter_criteria: Radio
+    ContentItem:
+      Name: Recent Radio
+      ContainerArt: >-
+        https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg
+  - type: filtersection
+    filter_section: recents,
+    filter_criteria: Spotify,
+    ContentItem:
+      Name: Recent Spotify
+      ContainerArt: >-
+        https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg
+  - type: filtersection
+    filter_section: userpresets
+    filter_criteria: Pandora
+    ContentItem:
+      Name: Pandora UserPresets
+      ContainerArt: >-
+        https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg
+```
 
 
 ## Recently Played Section Options
