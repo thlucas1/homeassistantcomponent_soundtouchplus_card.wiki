@@ -1067,7 +1067,7 @@ Specify the following parameters to create DLNA URL presets:
 * `ContentItem` (ContentItem object)  
 
   * `Name` (string)  
-    Title that will be displayed in the media browser tile (e.g. "Section Filter").  It is also the message text that will appear in the NowPlaying Track node for source-specific nowPlaying information; if omitted, default is "Unknown Track".
+    Title that will be displayed in the media browser tile (e.g. "70's Radio").  It is also the message text that will appear in the NowPlaying Track node for source-specific nowPlaying information; if omitted, default is "Unknown Track".
   * `ContainerArt` (string)  
     The url of the image to display for the media browser tile.  It is also used as the cover art image that represents the URL for source-specific nowPlaying information; if omitted, default is None.
   * `Location` (string)  
