@@ -29,9 +29,7 @@ Both installation types are covered below.
 - Click on `Add` to add the custom repository.
 - You can then click on the `SoundTouchPlus Card` repository entry (you may need to filter your list first to find the new entry).
 - Click on `download` to start the download. It will install the card to your `/config/www/community/homeassistantcomponent_soundtouchplus_card` directory.
-- Navigate to the dashboard that you want to add the card to.  You can also create a new dashboard as well.  Check out the HA docs for [How to Create a New Dashboard](https://www.home-assistant.io/dashboards/dashboards/#creating-a-new-dashboard) if you are new to dashboards.
-- click on the icon at the right top corner then on Edit dashboard.
-- You can now click on Add card in the bottom right corner and search for "Custom: SoundTouchPlus Card".
+- Refer to the [Card Picker](./Configuration-Options#card-picker) wiki topic for how to add the card to an HA dashboard.
 
 
 ## Manual Installation
@@ -44,4 +42,4 @@ Both installation types are covered below.
     - Resource Type = `Javascript Module`
     - click "Create" to create the resource.
 - Refresh your browser to reload any cached resources.
-- Go to the dashboard of your choice and add the card via HA Card Picker.
+- Refer to the [Card Picker](./Configuration-Options#card-picker) wiki topic for how to add the card to an HA dashboard.
