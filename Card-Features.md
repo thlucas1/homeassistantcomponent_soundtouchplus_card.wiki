@@ -181,7 +181,12 @@ Information details displayed include the following:
 
 
 ## Recently Played Section
-This section will display Recently Played items that are stored on the SoundTouch device.
+This section will display Recently Played items.
+
+If the device supports websockets, then the recently played cache will be queried (if enabled).  
+If the device does not support websockets OR the recently played cache is disabled, then the SoundTouch device will be queried for recently played items.
+
+Note that SoundTouch device recently played items will NOT contain coverart images for played items.  This is because the Bose firmware removes the image links due to copyrights.
 
 #### How It Looks (Panel Format)
 <img src="images/ui/masonry/recents.png?v01_20250211">   
@@ -193,7 +198,12 @@ Results are presented to the user in a media browser list format.  You can filte
 The media browser list supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Works
-Recently Played items are retrieved from the SoundTouch device using the SoundTouchPlus [recent_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-recent-list) service.  The items are retrieved in real time by the device (not cached).  The card will also update if the SoundTouchPlus integration detects a recently played list change in real-time.
+
+If the device supports websockets, then Recently Played items are retrieved from the recently played cache using the [recent_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-recent-list-cache) service.
+
+If the device does not support websockets, or the recently played cache list is disabled, then Recently Played items are retrieved from the SoundTouch device using the SoundTouchPlus [recent_list](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/wiki/Services-Provided#get-recent-list) service.  The items are retrieved in real time by the device (not cached).  
+
+The card will also update if the SoundTouchPlus integration detects a recently played list change in real-time.
 
 An item may be selected for play immediately by clicking on the item.
 
