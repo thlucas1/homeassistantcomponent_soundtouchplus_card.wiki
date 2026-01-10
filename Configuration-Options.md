@@ -1313,6 +1313,8 @@ Source account (e.g. Pandora username) used to connect to the Pandora music serv
 
 This account MUST be defined in the SoundTouch device source list.
 
+When editing this option from the card editor, the Pandora section must be enabled for accounts to be listed in the drop down list of available accounts.
+
 _YAML Example_  
 ```
 pandoraSourceAccount: 'JohnSmith@yahoo.com'
