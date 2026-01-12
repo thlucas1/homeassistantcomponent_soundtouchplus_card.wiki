@@ -1090,7 +1090,7 @@ userPresets:
 ```
 
 _YAML Example - JellyFin Media Server_  
-The following documents an example of a DLNA URL user preset that points to a Jellyfin Media Server.
+The following documents an example of a DLNA URL user preset that points to a single track hosted by a Jellyfin Media Server.
 ```
 userPresets:
   - type: dlnaurl
