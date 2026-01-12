@@ -1089,6 +1089,22 @@ userPresets:
       Location: http://edge-bauerall-01-gos2.sharp-stream.com/ghr70s.aac
 ```
 
+_YAML Example - JellyFin Media Server_  
+The following documents an example of a DLNA URL user preset that points to a Jellyfin Media Server.
+```
+userPresets:
+  - type: dlnaurl
+    artist_name: Eve 6
+    album_name: "Eve 6"
+    ContentItem:
+      Name: Open Road Song
+      ContainerArt: 'http://192.168.1.243:8096/Items/2d643595e001751fe83cd8b89a290d38/Images/Primary/0/e5b0ff798018155311fef6f91ae55134/jpg/480/480/0/0'
+      Location: 'http://192.168.1.243:8096/dlna/audio/2d643595-e001-751f-e83c-d8b89a290d38/stream.mp3?DeviceProfileId=9fd14732009944b1aafa5dd203624b07&DeviceId=BO5EBO5E-F00D-F00D-FEED-9070658C9D4A&MediaSourceId=2d643595e001751fe83cd8b89a290d38&Static=true&Tag=b4e0cdd5993f946c74172efab20e1780&dlnaheaders=true'
+      Source: UPNP
+      SourceAccount: UPnPUserName
+      IsPresetable: false
+```
+
 #### `userPresets` Filter Section Media
 This can be used to quickly display a section with the specified filter criteria.  For example, if you listen to numerous sources with "Radio" in the name you can quickly jump to and filter the Recently Played section for those matching titles.
 
