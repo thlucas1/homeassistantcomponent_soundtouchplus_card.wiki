@@ -61,6 +61,7 @@ Use the following index to locate the specific card section you would like to th
 | Config Option | Theme File Variable | Description  
 | :------------ | :------------------ | :----------  
 | `cardWaitProgressSliderColor` | `stpc-card-wait-progress-slider-color` | Color of the card area wait progress indicator (default `#2196F3`). |
+| `cardContentSectionMargin` | `stpc-card-content-margin` | Card content section margin value (default `0.0rem`). |
 
 ### Theme Variables - Card Footer Area
 
@@ -96,6 +97,7 @@ Use the following index to locate the specific card section you would like to th
 | `playerControlsColor` | `stpc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `stpc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
 | `playerControlsIconSize` | `stpc-player-controls-icon-size` | Size of the player media control icons (default `2.0rem`). |
+| `playerControlsIconJustifyContent` | `stpc-player-controls-icon-justify-content` | Justify content value of the player media control icons (default is 'center').  Examples: left, center, right, space-around, space-between, space-evenly, etc. |
 | `playerControlsIconToggleColor` | `stpc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
 | `playerHeaderBackgroundColor` | `stpc-player-header-bg-color` | Gradient color of the player header background (default `#0000bb`). |
 | `playerHeaderTitle1Color` | `stpc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
@@ -107,8 +109,11 @@ Use the following index to locate the specific card section you would like to th
 | `playerMinimizedTitleColor` | `stpc-player-minimized-title-color` | Player minimized title text color (default `#ffffff`). |
 | `playerMinimizedTitleFontSize` | `stpc-player-minimized-title-font-size` | Player minimized title text font-size (default `1.0rem`). |
 | `playerProgressLabelColor` | `stpc-player-progress-label-color` | Color of the player progress text labels (default `#ffffff`). |
+| `playerProgressLabelFontSize` | `stpc-player-progress-label-font-size` | Font size of the player progress text labels (default `x-small`). |
+| `playerProgressLabelPaddingLR` | `stpc-player-progress-label-padding-lr` | Horizontal padding value of the player progress text labels (default is `0rem`). |
 | `playerProgressSliderColor` | `stpc-player-progress-slider-color` | Color of the player progress slider bar (default `#2196F3`). |
 | `playerVolumeLabelColor` | `stpc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
+| `playerVolumeLabelFontSize` | `stpc-player-volume-label-font-size` | Font size of the player volume text labels (default `x-small`). |
 | `playerVolumeSliderColor` | `stpc-player-volume-slider-color` | Color of the player volume slider bar (default `#2196F3`). |
 
 
