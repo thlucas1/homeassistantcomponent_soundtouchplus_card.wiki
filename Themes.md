@@ -115,6 +115,7 @@ Use the following index to locate the specific card section you would like to th
 | `playerVolumeLabelColor` | `stpc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
 | `playerVolumeLabelFontSize` | `stpc-player-volume-label-font-size` | Font size of the player volume text labels (default `x-small`). |
 | `playerVolumeSliderColor` | `stpc-player-volume-slider-color` | Color of the player volume slider bar (default `#2196F3`). |
+| `playerVolumeSliderThickness` | `stpc-player-volume-slider-thickness` | Thickness of the player volume slider bar (default `1rem`). |
 
 
 ## Theme Files Index
