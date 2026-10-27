@@ -17,6 +17,7 @@ Use the following index to get to where you want to be.
   * [`height`](#height)
   * [`sectionDefault`](#sectiondefault)
   * [`touchSupportDisabled`](#touchsupportdisabled)
+  * [`cardImageThumbnailsReplaceHttpWithHttps`](#cardimagethumbnailsreplacehttpwithhttps)
 
 * [Player Section Options](#player-section-options)
 
@@ -270,6 +271,19 @@ Will disable touch support events for media browser items
 touchSupportDisabled: true
 ```  
 
+### `cardImageThumbnailsReplaceHttpWithHttps`
+True to force image url thumbnails that utilize `http:` prefixes to use an `https://` prefix instead.
+
+- type: boolean
+- required: false
+- default: false
+
+If your HA dashboard is loaded over HTTPS but an image is requested from an `http://` URL, the embedded browser may block the image as insecure mixed content.  This happens frequently (by default) for devices that utilize the Android OS.  
+
+_YAML Example_  
+```
+cardImageThumbnailsReplaceHttpWithHttps: true
+```  
 
 ## Player Section Options
 
