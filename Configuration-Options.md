@@ -272,7 +272,7 @@ touchSupportDisabled: true
 ```  
 
 ### `cardImageThumbnailsReplaceHttpWithHttps`
-True to force image url thumbnails that utilize `http:` prefixes to use an `https://` prefix instead.
+True to force image url thumbnails that utilize `http://` prefixes to use an `https://` prefix instead.
 
 - type: boolean
 - required: false
