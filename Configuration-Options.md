@@ -499,6 +499,19 @@ _YAML Example_
 playerControlsHideTrackNext: false
 ```  
 
+### `playerControlsHideRatingControls`
+Hide thumbs up / down rating buttons in the controls area of the Player section form.
+Rating buttons are automatically hidden if the selected SOURCE does not support ratings (e.g. if the `stp_nowplaying_isratingenabled` player attribute is null).
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideRatingControls: false
+```  
+
 ### `playerControlsHideRepeat`
 Hide repeat button in the controls area of the Player section form.
 
