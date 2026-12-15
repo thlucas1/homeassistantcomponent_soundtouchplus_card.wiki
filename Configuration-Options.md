@@ -40,6 +40,7 @@ Use the following index to get to where you want to be.
     * [`playerControlsHidePlayPause`](#playercontrolshideplaypause)
     * [`playerControlsHideTrackNext`](#playercontrolshidetracknext)
     * [`playerControlsHideRepeat`](#playercontrolshiderepeat)
+    * [`playerControlsHideRatingControls`](#playercontrolshideratingcontrols)
     * [`playerControlsHide`](#playercontrolshide)
 
   * [Player Section Volume Control Options](#player-section-volume-control-options)
